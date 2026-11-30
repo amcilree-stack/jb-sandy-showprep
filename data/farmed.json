@@ -2,6 +2,96 @@
  "note": "Bits farmed from other morning shows, rewritten as JB & Sandy Austin versions. Items older than 7 days drop to the archive. Newest first.",
  "items": [
   {
+   "id": "elvis-gen-z-emoji-conversation-enders",
+   "added": "2026-11-30",
+   "show": "Elvis Duran and the Morning Show",
+   "title": "Are thumbs-up and check-mark emojis passive-aggressive?",
+   "how": "The room reacted to a report that Gen Z finds some emojis (like the yellow thumbs-up) negative \"conversation enders\" and argued over who uses them.",
+   "ours": "JB defends the thumbs-up, Tricia says it's a door slammed in your face, Sandy reads his last five texts on air. Phones: Austin, which emoji reply drives you nuts?",
+   "url": "https://omny.fm/shows/elvis-duran-and-the-morning-show-on-demand/full-show-the-day-we-exposed-a-cheater"
+  },
+  {
+   "id": "elvis-tv-theme-song-contest",
+   "added": "2026-11-30",
+   "show": "Elvis Duran and the Morning Show",
+   "title": "Name the greatest TV show from its theme song",
+   "how": "They played 5-second clips of theme songs from a \"top TV shows of all time\" list and a caller (with her husband in the car) guessed, calling Veep \"Bonanza.\"",
+   "ours": "Austin edition: five seconds of a classic TV theme and a caller has to name it, with JB vs. Sandy calling their guesses first. Phones: Austin, call in and name that theme song.",
+   "url": "https://omny.fm/shows/elvis-duran-and-the-morning-show-on-demand/full-show-the-day-we-exposed-a-cheater"
+  },
+  {
+   "id": "elvis-why-cheat-at-wordle",
+   "added": "2026-11-30",
+   "show": "Elvis Duran and the Morning Show",
+   "title": "Why would anyone cheat at Wordle?",
+   "how": "Elvis asked why people cheat at Wordle at all, and the room traded their go-to starter words (audio, snarl) instead.",
+   "ours": "JB, Sandy and Tricia reveal their Wordle starter words and who in the building might be cheating. Phones: Austin, what's your starter word, and have you ever cheated?",
+   "url": "https://omny.fm/shows/elvis-duran-and-the-morning-show-on-demand/full-show-the-day-we-exposed-a-cheater"
+  },
+  {
+   "id": "mojo-did-it-just-for-the-free-stuff",
+   "added": "2026-11-30",
+   "show": "Mojo in the Morning",
+   "title": "Did it just for the free stuff (and regretted it)",
+   "how": "Mojo gave blood again after a friend raved about the snacks, found three bags of chips and juice boxes, then took calls on doing something just for the freebie.",
+   "ours": "Sandy confesses the timeshare-pitch or free-T-shirt line he regrets, JB has one too. Phones: Austin, what did you do only for the free stuff that wasn't worth it?",
+   "url": "https://omny.fm/shows/mojo-in-the-morning/mojo-wanted-something-for-free-1"
+  },
+  {
+   "id": "mojo-kev-taco-bell-sick-remedy",
+   "added": "2026-11-30",
+   "show": "Mojo in the Morning",
+   "title": "Kev's sick-day cure: 20 Taco Bell tacos",
+   "how": "Kev came back from being sick and, after talking doctor and onions-in-socks remedies, swore Taco Bell (20 tacos) is what fixes him.",
+   "ours": "JB, Sandy and Tricia share the weird food or home remedy they swear cures a cold. Phones: Austin, what's your strange sick-day cure?",
+   "url": "https://omny.fm/shows/mojo-in-the-morning/kev-spent-how-much-at-tacobell-on-himself"
+  },
+  {
+   "id": "mojo-anna-solo-holiday-traditions",
+   "added": "2026-11-30",
+   "show": "Mojo in the Morning",
+   "title": "Single and doing the couple holiday traditions anyway",
+   "how": "Anna, single five years, said she is done waiting for a partner and is buying herself tickets to the couple-and-family holiday outings.",
+   "ours": "Tricia and the guys pick the holiday tradition worth doing solo in Austin (Trail of Lights, Zilker Tree). Phones: Austin, what holiday tradition do you do on your own?",
+   "url": "https://omny.fm/shows/mojo-in-the-morning/annas-making-her-own-holiday-traditions"
+  },
+  {
+   "id": "mojo-anna-uber-rating-ruined",
+   "added": "2026-11-30",
+   "show": "Mojo in the Morning",
+   "title": "My friend ruined my Uber rating",
+   "how": "Anna told how a friend in her multi-stop Uber started ordering the driver to pull over, wrecking Anna's rider rating, then they checked the room's ratings.",
+   "ours": "Everybody opens the app and reads their rider rating live, lowest buys breakfast. Phones: Austin, what's your Uber rating and who ruined it?",
+   "url": "https://omny.fm/shows/mojo-in-the-morning/annas-uber-rating-is-ruined"
+  },
+  {
+   "id": "mojo-most-dangerous-question-spouse",
+   "added": "2026-11-30",
+   "show": "Mojo in the Morning",
+   "title": "The most dangerous question to ask your spouse",
+   "how": "A co-host said her husband asked \"what's one thing you'd change about me?\" and she instantly answered \"your bottom teeth,\" then they took calls.",
+   "ours": "JB and Sandy name the question they'll never ask their wives, Tricia weighs in. Phones: Austin, what's the most dangerous question you've asked (or answered) with your spouse?",
+   "url": "https://omny.fm/shows/mojo-in-the-morning/the-most-dangerous-thing-to-say-to-your-spouse"
+  },
+  {
+   "id": "mojo-what-did-your-kid-come-home-with",
+   "added": "2026-11-30",
+   "show": "Mojo in the Morning",
+   "title": "What did your kid come home from school with?",
+   "how": "Kev's son came home from school with a completely different hairstyle than he left with, and the show asked parents what their kids came home with (or without).",
+   "ours": "Sandy and Tricia share the stuff their kids came home with from school. Phones: Austin parents, what did your kid come home with that you didn't see coming?",
+   "url": "https://omny.fm/shows/mojo-in-the-morning/what-did-your-kid-come-home-with"
+  },
+  {
+   "id": "mojo-they-fought-in-front-of-me",
+   "added": "2026-11-30",
+   "show": "Mojo in the Morning",
+   "title": "Workers arguing in front of you",
+   "how": "Mojo told how the two techs running his medical scan bickered with each other (and told him to \"stop talking\"), then asked about employees fighting in front of customers.",
+   "ours": "JB and Sandy's awkward bystander moments, like the restaurant where the cooks were going at it. Phones: Austin, have you ever been the customer stuck in the middle of workers arguing?",
+   "url": "https://omny.fm/shows/mojo-in-the-morning/they-fought-in-front-of-me-1"
+  },
+  {
    "id": "mojo-places-i-do-not-want-to-see-men-at",
    "added": "2026-11-27",
    "show": "Mojo in the Morning",
@@ -2586,13 +2676,13 @@
   }
  ],
  "pick": {
-  "date": "2026-11-27",
-  "show": "Carrie & Tommy",
-  "market": "Australia (Hit Network national drive, LiSTNR), CHR/pop",
-  "title": "Is it okay to steal advent calendar chocolates from kids before December 1st?",
-  "how": "Carrie and Tommy debated whether it's fair game to sneak chocolates from the kids' advent calendar before December even starts, as long as you replace them in time (Nov 26 show).",
-  "ours": "Advent calendar court: JB says the pre-December chocolate is fair game, Sandy and Tricia call it a crime against Christmas. Phones: Austin, have you ever snuck a treat from the kids' advent calendar (or caught someone doing it)?",
-  "url": "https://omny.fm/shows/carrie-tommy/full-is-it-okay-to-steal-advent-calendar-chocolates-from-kids-if-it-s-before-the-1st-of-december"
+  "date": "2026-11-30",
+  "show": "Move Mornings with Erin and Peter",
+  "market": "Halifax, Nova Scotia, Canada (MOVE 100), Hot AC",
+  "title": "What are you weirdly attached to?",
+  "how": "Erin admitted she's distraught that the aquarium screen saver on her Roku TV disappeared, Peter realized he's still attached to his childhood kitty-cat blanket, and they took calls and texts on what listeners are oddly attached to (Nov 27 show).",
+  "ours": "JB, Sandy and Tricia each confess the odd thing they can't let go of (the ratty hoodie, the old truck key, the screen saver). Phones: Austin, what are you weirdly attached to?",
+  "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-novembe-27-what-youre-weirdly-attached-to-feelin-like-a-kid-the-friday-song"
  },
  "pick_history": [
   {
@@ -2762,6 +2852,12 @@
    "show": "Carrie & Tommy",
    "format": "International (Australia) CHR/pop",
    "market": "Australia (Hit Network national drive)"
+  },
+  {
+   "date": "2026-11-30",
+   "show": "Move Mornings with Erin and Peter",
+   "format": "International (Canada) Hot AC",
+   "market": "Halifax, Nova Scotia, Canada (MOVE 100)"
   }
  ]
 }
