@@ -408,6 +408,23 @@
    "status": "ok",
    "head_ok": false,
    "tail_ok": true
+  },
+  {
+   "id": "doc-46c357ce88",
+   "url": "https://www.youtube.com/watch?v=rnhaBsdWqWw&authuser=0",
+   "tag": "",
+   "doc_desc": "Ali Stand By Me",
+   "title": "Ali Stand By Me",
+   "desc": "Ali Stand By Me",
+   "added": "2026-12-01",
+   "file": "sb-audio/doc-46c357ce88.mp3",
+   "duration": 131.3,
+   "outcue": "…stand by me, stand by me.",
+   "incue": "When the night has come,…",
+   "transcript": "When the night has come, and the land is dark, and the moon is the only light we see, no I won't be afraid, no I won't be afraid, just as long as you stand, stand by me. And darling, darling, stand by me, oh stand by me, oh stand, stand by me, stand by me. If the sky that we lift up on should crumble and fall for the mountain, she'll crumble to the sea. No I won't be afraid, no I won't be afraid, just as long as you stand, stand by me. And darling, darling, stand by me, oh stand by me, oh stand now, stand by me, stand by me. And darling, darling, stand by me, oh stand by me, oh stand, stand by me, stand by me.",
+   "status": "ok",
+   "head_ok": true,
+   "tail_ok": true
   }
  ],
  "skipped": [
