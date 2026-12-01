@@ -2,6 +2,114 @@
  "note": "Bits farmed from other morning shows, rewritten as JB & Sandy Austin versions. Items older than 7 days drop to the archive. Newest first.",
  "items": [
   {
+   "id": "kidd-glowing-backhanded-compliment",
+   "added": "2026-12-01",
+   "show": "The Kidd Kraddick Morning Show",
+   "title": "Is \"you're glowing\" a backhanded compliment?",
+   "how": "Someone told Ana she's glowing and she wondered on air whether it was really a backhanded compliment, then they asked how much Thanksgiving food listeners still have left over (Nov 30).",
+   "ours": "Tricia gets told she's glowing, JB says it means 'you look pregnant,' Sandy ranks the sneakiest compliments he's gotten. Phones: Austin, what's the worst backhanded compliment you've ever gotten?",
+   "url": "https://mix977.iheart.com/featured/kidd-kraddick-morning-show/content/2026-11-30-270-kpod-the-kidd-kraddick-mor-happy-monday-glowing-and-thanksgiving-day-fo/"
+  },
+  {
+   "id": "kidd-is-your-christmas-tree-up",
+   "added": "2026-12-01",
+   "show": "The Kidd Kraddick Morning Show",
+   "title": "Is your tree and Christmas decor up yet?",
+   "how": "Monday after Thanksgiving the room polled each other and listeners on whether the tree and decorations are already up (Nov 30).",
+   "ours": "JB's tree went up before the turkey, Sandy hasn't found the box of lights, Tricia judges both. Phones: Austin, is your tree up yet, or are you a 'wait till December 15th' house?",
+   "url": "https://mix977.iheart.com/featured/kidd-kraddick-morning-show/content/2026-11-30-270-kpod-the-kidd-kraddick-mor-christmas-decor/"
+  },
+  {
+   "id": "elvis-family-game-night-and-holiday-shoppers",
+   "added": "2026-12-01",
+   "show": "Elvis Duran and the Morning Show",
+   "title": "Family game night gets way too competitive",
+   "how": "In Around the Room, Gandhi told how a family game-show night brought out everybody's competitive side, Skeery went off on inconsiderate holiday shoppers and Sam shared a simple way to spread holiday cheer on her street (Nov 30).",
+   "ours": "Sandy admits he flipped the Monopoly board over the holiday, Tricia names the sorest loser in the family, JB rants about cart-blockers at H-E-B. Phones: Austin, who's the sorest loser at your family game night?",
+   "url": "https://omny.fm/shows/elvis-duran-and-the-morning-show-on-demand/around-the-room-gandhi-takes-family-game-night-to-the-next-level"
+  },
+  {
+   "id": "elvis-daily-game-holiday-songs",
+   "added": "2026-12-01",
+   "show": "Elvis Duran and the Morning Show",
+   "title": "Guess the holiday song from a quick snippet",
+   "how": "Daily Game: a caller had to name the holiday song from a split-second snippet (Nov 30).",
+   "ours": "Tricia plays one-second clips of Christmas songs, JB and Sandy race the callers to name them. Phones: Austin, think you can name that Christmas song in one second?",
+   "url": "https://omny.fm/shows/elvis-duran-and-the-morning-show-on-demand/daily-game-holiday-songs"
+  },
+  {
+   "id": "elvis-new-year-new-us",
+   "added": "2026-12-01",
+   "show": "Elvis Duran and the Morning Show",
+   "title": "What do you want to try and master in the new year?",
+   "how": "Daily Highlight: the crew planned the new things each of them wants to try and master in the new year (Nov 30).",
+   "ours": "JB swears 2027 is the year he learns guitar, Tricia wants to master sourdough, Sandy picks something he'll quit by Feb 1. Phones: Austin, what's the one thing you're going to master next year?",
+   "url": "https://omny.fm/shows/elvis-durans-daily-highlight/daily-highlight-new-year-new-us"
+  },
+  {
+   "id": "mojo-date-an-exs-sibling",
+   "added": "2026-12-01",
+   "show": "Mojo in the Morning",
+   "title": "Can you date your ex's sibling?",
+   "how": "Anna's ex-boyfriend's brother reached out after years of no contact to hang out, and the room debated whether dating an ex's sibling is ever OK (Nov 30).",
+   "ours": "Tricia says absolutely not, JB says it depends how long ago, Sandy imagines that Thanksgiving table. Phones: Austin, have you ever dated your ex's brother or sister, and how'd that go?",
+   "url": "https://omny.fm/shows/mojo-in-the-morning/can-you-date-an-exes-sibling"
+  },
+  {
+   "id": "mojo-the-last-haircut",
+   "added": "2026-12-01",
+   "show": "Mojo in the Morning",
+   "title": "The last haircut (kids growing up)",
+   "how": "Mojo told a story about taking his son Joe for a haircut that turned into a nostalgic talk about kids growing up and family roles changing (Nov 30).",
+   "ours": "Sandy and Tricia share the 'last time' moment they didn't know was the last time with the kids, JB keeps it light. Phones: Austin, what 'last time' with your kids sneaked up on you?",
+   "url": "https://omny.fm/shows/mojo-in-the-morning/the-last-haircut"
+  },
+  {
+   "id": "johnjay-thanksgiving-bombs-dropped",
+   "added": "2026-12-01",
+   "show": "Johnjay & Rich",
+   "title": "Thanksgiving bombs were dropped",
+   "how": "They asked listeners what drama and surprise announcements got dropped at the Turkey Day table (Nov 30).",
+   "ours": "JB, Sandy and Tricia each report the biggest bombshell at their Thanksgiving table. Phones: Austin, what bomb got dropped at your Thanksgiving?",
+   "url": "https://omny.fm/shows/johnjay-rich-on-demand/thanksgiving-bombs-were-dropped"
+  },
+  {
+   "id": "johnjay-secrets-to-look-younger",
+   "added": "2026-12-01",
+   "show": "Johnjay & Rich",
+   "title": "The secrets to make you look younger",
+   "how": "Post-Thanksgiving 'diet starts today' show ran a segment on ways to make you look younger (Nov 30).",
+   "ours": "Tricia lists the real tips, JB swears by his beard dye, Sandy says sunglasses and a hat. Phones: Austin, what's your secret to looking younger?",
+   "url": "https://omny.fm/shows/johnjay-rich-on-demand/the-secret-s-to-make-you-look-younger"
+  },
+  {
+   "id": "joe-show-one-sided-beef",
+   "added": "2026-12-01",
+   "show": "The Joe Show",
+   "title": "Do you have a one-sided beef?",
+   "how": "Katie confessed to a 'one-sided beef' with someone who has no idea, and they asked listeners for theirs (Nov 30).",
+   "ours": "Tricia admits a secret grudge against a neighbor, JB has one with a barista, Sandy's is with a weatherman. Phones: Austin, who do you have a one-sided beef with that has no clue?",
+   "url": "https://omny.fm/shows/the-joe-show/katies-one-sided-beef"
+  },
+  {
+   "id": "joe-show-still-care-about-sales",
+   "added": "2026-12-01",
+   "show": "The Joe Show",
+   "title": "Cyber Monday: do we still care about the sales?",
+   "how": "On Cyber Monday they asked whether anybody still gets excited about the sales or if everyone's over it (Nov 30).",
+   "ours": "JB brags about a deal, Tricia says every day is a sale now, Sandy shows his cart he never checked out. Phones: Austin, did you actually buy anything on Black Friday or Cyber Monday?",
+   "url": "https://omny.fm/shows/the-joe-show/do-we-still-care-about-the-sales"
+  },
+  {
+   "id": "seacrest-reuse-ig-pic-holiday-card",
+   "added": "2026-12-01",
+   "show": "On Air with Ryan Seacrest",
+   "title": "Can you reuse an old Instagram pic for your holiday card?",
+   "how": "Tanya wanted to reuse a photo she'd already posted on Instagram for the family holiday card and asked if a not-so-recent pic is allowed (Nov 30).",
+   "ours": "Tricia defends recycling last summer's beach photo, JB says the card should be fresh, Sandy hasn't sent a card since 2009. Phones: Austin, is it OK to reuse an old photo on your Christmas card?",
+   "url": "https://omny.fm/shows/on-air-with-ryan-seacrest/tanya-wants-to-reuse-an-ig-pic-for-their-holiday-card"
+  },
+  {
    "id": "elvis-gen-z-emoji-conversation-enders",
    "added": "2026-11-30",
    "show": "Elvis Duran and the Morning Show",
@@ -2676,13 +2784,13 @@
   }
  ],
  "pick": {
-  "date": "2026-11-30",
-  "show": "Move Mornings with Erin and Peter",
-  "market": "Halifax, Nova Scotia, Canada (MOVE 100), Hot AC",
-  "title": "What are you weirdly attached to?",
-  "how": "Erin admitted she's distraught that the aquarium screen saver on her Roku TV disappeared, Peter realized he's still attached to his childhood kitty-cat blanket, and they took calls and texts on what listeners are oddly attached to (Nov 27 show).",
-  "ours": "JB, Sandy and Tricia each confess the odd thing they can't let go of (the ratty hoodie, the old truck key, the screen saver). Phones: Austin, what are you weirdly attached to?",
-  "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-novembe-27-what-youre-weirdly-attached-to-feelin-like-a-kid-the-friday-song"
+  "date": "2026-12-01",
+  "show": "Valentine In The Morning",
+  "market": "Los Angeles (KBIG 104.3 MYfm), AC",
+  "title": "Have you ever been kicked off a team?",
+  "how": "On Monday's show (Nov 30) Valentine, Jill and Jon asked listeners if they've ever been kicked off a team, plus whether they've dated someone who wasn't over their ex, alongside the VITM Listener Feud.",
+  "ours": "JB confesses the rec-league team that cut him, Tricia was booted from a bowling league, Sandy got fired from the station softball team. Phones: Austin, have you ever been kicked off a team?",
+  "url": "https://omny.fm/shows/valentine-in-the-morning-replay/team-trouble-ex-drama"
  },
  "pick_history": [
   {
@@ -2858,6 +2966,12 @@
    "show": "Move Mornings with Erin and Peter",
    "format": "International (Canada) Hot AC",
    "market": "Halifax, Nova Scotia, Canada (MOVE 100)"
+  },
+  {
+   "date": "2026-12-01",
+   "show": "Valentine In The Morning",
+   "format": "AC",
+   "market": "Los Angeles (KBIG 104.3 MYfm)"
   }
  ]
 }
