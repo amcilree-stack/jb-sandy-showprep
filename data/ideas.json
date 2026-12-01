@@ -2,6 +2,25 @@
  "doc": "https://docs.google.com/document/d/1DT2dLgDE7Hg_TdkzAmNEQKpL1m89vXj6-RyxtHeQQvw/export?format=txt",
  "items": [
   {
+   "id": "superbowl-shuffle",
+   "title": "Superbowl Shuffle",
+   "body": null,
+   "doc_text": "Superbowl Shuffle",
+   "added": "2026-12-01",
+   "links": [
+    {
+     "url": "https://www.youtube.com/watch?v=BnwmxJ6RDHw&list=RDBnwmxJ6RDHw&start_radio=1",
+     "label": "Superbowl Shuffle"
+    }
+   ],
+   "social": [
+    "https://www.youtube.com/watch?v=BnwmxJ6RDHw&list=RDBnwmxJ6RDHw&start_radio=1"
+   ],
+   "doc_lines": [
+    "3bb459cd24ea"
+   ]
+  },
+  {
    "id": "ali-stand-by-me",
    "title": "Ali Stand By Me",
    "body": null,

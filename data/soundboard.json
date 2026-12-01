@@ -447,6 +447,11 @@
    "url": "https://www.instagram.com/p/De98wNRGx2A/?mdxt=Mmd1MWlkMm85NGMx",
    "checked": "2026-10-27",
    "reason": "no audio track (photo post / no video)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=BnwmxJ6RDHw&list=RDBnwmxJ6RDHw&start_radio=1",
+   "checked": "2026-12-01",
+   "reason": "could not confirm audio"
   }
  ]
 }
