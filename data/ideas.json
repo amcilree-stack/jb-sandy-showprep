@@ -2,6 +2,24 @@
  "doc": "https://docs.google.com/document/d/1DT2dLgDE7Hg_TdkzAmNEQKpL1m89vXj6-RyxtHeQQvw/export?format=txt",
  "items": [
   {
+   "id": "levian-bakery-best-cookie-in-ny-coming-to-austin",
+   "title": "Levian bakery best cookie in NY coming to Austin",
+   "body": null,
+   "doc_text": "Levian bakery best cookie in NY coming to Austin",
+   "added": "2026-12-02",
+   "links": [
+    {
+     "url": "https://www.mysanantonio.com/business/article/levain-bakery-austin-22546336.php",
+     "label": "Levian bakery"
+    }
+   ],
+   "social": [],
+   "doc_lines": [
+    "9029aecb990c"
+   ],
+   "partial": "Added to an existing note in the doc"
+  },
+  {
    "id": "superbowl-shuffle",
    "title": "Superbowl Shuffle",
    "body": null,
