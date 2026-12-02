@@ -2,6 +2,105 @@
  "note": "Bits farmed from other morning shows, rewritten as JB & Sandy Austin versions. Items older than 7 days drop to the archive. Newest first.",
  "items": [
   {
+   "id": "mojo-no-good-deed",
+   "added": "2026-12-02",
+   "show": "Mojo in the Morning",
+   "title": "No good deed goes unpunished",
+   "how": "Tuesday (Dec 1) the room traded stories of everyday nice moves that backfired, from holding a door at a restaurant to letting someone cut in line at the mall.",
+   "ours": "Sandy held the door and got yelled at, Tricia let a guy merge and got honked at, JB swears off being nice till January. Phones: Austin, when did a good deed totally backfire on you?",
+   "url": "https://omny.fm/shows/mojo-in-the-morning/no-good-deed-1"
+  },
+  {
+   "id": "mojo-paid-for-mall-parking-spot",
+   "added": "2026-12-02",
+   "show": "Mojo in the Morning",
+   "title": "Mojo paid for a parking spot at the mall",
+   "how": "Tuesday (Dec 1) Mojo admitted he paid for a parking spot at the mall and the show swapped holiday mall-parking chaos stories.",
+   "ours": "Domain parking in December: JB circles 40 minutes, Sandy would pay $50 for a front spot, Tricia parks at H-E-B and walks. Phones: Austin, what's the most you'd pay for a holiday parking spot?",
+   "url": "https://omny.fm/shows/mojo-in-the-morning/mojo-paid-for-a-parking-spot"
+  },
+  {
+   "id": "mojo-dog-ate-the-decor",
+   "added": "2026-12-02",
+   "show": "Mojo in the Morning",
+   "title": "The dog ate the decor",
+   "how": "Tuesday (Dec 1) they talked pets getting into holiday decorations in the unlikeliest places.",
+   "ours": "Tricia's dog vs. the tree skirt, JB's cat climbs the tree, Sandy's ornament graveyard. Phones: Austin, what Christmas decoration has your pet destroyed?",
+   "url": "https://omny.fm/shows/mojo-in-the-morning/the-dog-ate-the-decor"
+  },
+  {
+   "id": "joe-can-do-it-after-watching-it",
+   "added": "2026-12-02",
+   "show": "The Joe Show",
+   "title": "What can you do just from watching a video?",
+   "how": "Tuesday (Dec 1) the 9AM hour asked what thing you can pull off after watching it a few times on video.",
+   "ours": "JB fixed a garbage disposal off YouTube, Sandy learned to tie a bow tie, Tricia did her own lash lift. Phones: Austin, what did you teach yourself from a video?",
+   "url": "https://omny.fm/shows/the-joe-show/can-do-it-after-watching-it"
+  },
+  {
+   "id": "joe-kids-wont-experience-toys-r-us",
+   "added": "2026-12-02",
+   "show": "The Joe Show",
+   "title": "Kids won't ever experience Toys\"R\"Us",
+   "how": "Tuesday (Dec 1) Joe argued today's kids are missing something they'll never get back, using Toys\"R\"Us as the example.",
+   "ours": "Sandy mourns the Toys\"R\"Us catalog, JB misses Blockbuster Friday nights, Tricia picks the mall arcade. Phones: Austin, what's something from your childhood kids today will never get to experience?",
+   "url": "https://omny.fm/shows/the-joe-show/kids-didnt-experience-it"
+  },
+  {
+   "id": "joe-coffee-budgeting",
+   "added": "2026-12-02",
+   "show": "The Joe Show",
+   "title": "Joe's coffee budgeting",
+   "how": "Monday (Nov 30) Joe gave up his usual coffee routine for the work coffee and asked listeners what one thing they cut to save money.",
+   "ours": "Sandy drinks the station coffee, JB gave up DoorDash, Tricia refuses to give up Starbucks. Phones: Austin, what's the one thing you cut out of your budget?",
+   "url": "https://omny.fm/shows/the-joe-show/joes-coffee-budgeting"
+  },
+  {
+   "id": "johnjay-rich-bought-it-to-change-your-life",
+   "added": "2026-12-02",
+   "show": "Johnjay & Rich",
+   "title": "You bought it to change your life, but it never did",
+   "how": "Tuesday (Dec 1) they took calls on stuff people bought to change their lives that never did.",
+   "ours": "JB's Peloton is a coat rack, Sandy's air fryer still in the box, Tricia's planner died on January 4th. Phones: Austin, what did you buy to change your life that never did?",
+   "url": "https://omny.fm/shows/johnjay-rich-on-demand/you-bought-it-to-change-your-life-but-it-never-did"
+  },
+  {
+   "id": "johnjay-rich-sounds-that-make-you-crash-out",
+   "added": "2026-12-02",
+   "show": "Johnjay & Rich",
+   "title": "Sounds that make you crash out",
+   "how": "Tuesday (Dec 1) the show ran a segment on sounds that make you lose it.",
+   "ours": "Sandy can't take loud chewing, JB hates the microwave beep, Tricia loses it at a squeaky shopping cart. Phones: Austin, what sound makes you crash out?",
+   "url": "https://omny.fm/shows/johnjay-rich-on-demand/sounds-that-make-you-crash-out"
+  },
+  {
+   "id": "elvis-near-death-experiences",
+   "added": "2026-12-02",
+   "show": "Elvis Duran and the Morning Show",
+   "title": "Near death experiences",
+   "how": "Tuesday's Daily Highlight (Dec 1) asked the room for their near-death experiences, and Nate's was tied to the show itself.",
+   "ours": "JB's close call on MoPac, Sandy's scary lake story, Tricia's nearly-choked-on-a-grape moment. Phones: Austin, what's your closest call?",
+   "url": "https://omny.fm/shows/elvis-durans-daily-highlight/daily-highlight-near-death-experiences"
+  },
+  {
+   "id": "kidd-struggling-with-words",
+   "added": "2026-12-02",
+   "show": "The Kidd Kraddick Morning Show",
+   "title": "Struggling to remember a word mid-story",
+   "how": "Tuesday (Dec 1) they asked if you've ever blanked on a word while telling a story or explaining something.",
+   "ours": "Sandy forgets the word 'thing' mid-break, JB plays charades to finish, Tricia always fills it in. Phones: Austin, what word do you always blank on?",
+   "url": "https://mix977.iheart.com/featured/kidd-kraddick-morning-show/content/2026-12-01-270-kpod-the-kidd-kraddick-mor-struggling-with-words-and-celebrity-gossip-h/"
+  },
+  {
+   "id": "kidd-dont-like-loud-noises",
+   "added": "2026-12-02",
+   "show": "The Kidd Kraddick Morning Show",
+   "title": "Realizing you don't like loud noises anymore",
+   "how": "Tuesday (Dec 1) Audrey said she's realizing she doesn't like loud noises, paired with a Love Letters to Kellie segment.",
+   "ours": "Sandy wears earplugs at concerts now, JB says that's getting old, Tricia can't stand a blender. Phones: Austin, what loud noise can you not handle anymore?",
+   "url": "https://mix977.iheart.com/featured/kidd-kraddick-morning-show/content/2026-12-01-270-kpod-the-kidd-kraddick-mor-loud-noises-and-love-letters-to-kellieno-emo/"
+  },
+  {
    "id": "kidd-glowing-backhanded-compliment",
    "added": "2026-12-01",
    "show": "The Kidd Kraddick Morning Show",
@@ -2784,13 +2883,13 @@
   }
  ],
  "pick": {
-  "date": "2026-12-01",
-  "show": "Valentine In The Morning",
-  "market": "Los Angeles (KBIG 104.3 MYfm), AC",
-  "title": "Have you ever been kicked off a team?",
-  "how": "On Monday's show (Nov 30) Valentine, Jill and Jon asked listeners if they've ever been kicked off a team, plus whether they've dated someone who wasn't over their ex, alongside the VITM Listener Feud.",
-  "ours": "JB confesses the rec-league team that cut him, Tricia was booted from a bowling league, Sandy got fired from the station softball team. Phones: Austin, have you ever been kicked off a team?",
-  "url": "https://omny.fm/shows/valentine-in-the-morning-replay/team-trouble-ex-drama"
+  "date": "2026-12-02",
+  "show": "The Morning Hustle",
+  "market": "National syndication (Urban One / Reach Media), urban/hip-hop",
+  "title": "Is talking marriage too soon a red flag?",
+  "how": "On Tuesday's show (Dec 1) Kyle Santilli and Alton Walker, with Sheree Nicole sitting in for Lore'l, debated whether talking marriage too soon is a red flag (and the 'November Theory' of relationships) and took listener calls on marriage timing.",
+  "ours": "Tricia says if he brings up marriage on date two, run; Sandy proposed fast and it worked; JB thinks there's a six-month rule. Phones: Austin, how soon is too soon to talk about marriage?",
+  "url": "https://omny.fm/shows/the-morning-hustle/full-ep-tyler-perry-lawsuit-dropped-cardi-b-tour-plans-rihanna-opens-up-about-home-shooting"
  },
  "pick_history": [
   {
@@ -2972,6 +3071,12 @@
    "show": "Valentine In The Morning",
    "format": "AC",
    "market": "Los Angeles (KBIG 104.3 MYfm)"
+  },
+  {
+   "date": "2026-12-02",
+   "show": "The Morning Hustle",
+   "format": "Urban/hip-hop",
+   "market": "National syndication (Urban One / Reach Media)"
   }
  ]
 }
