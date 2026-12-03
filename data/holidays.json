@@ -3,7 +3,7 @@
  "holidays": [
   {
    "key": "newyears",
-   "label": "🎆 New Year's",
+   "label": "\ud83c\udf86 New Year's",
    "rule": {
     "type": "fixed",
     "month": 1,
@@ -21,7 +21,7 @@
   },
   {
    "key": "valentines",
-   "label": "💘 Valentine's",
+   "label": "\ud83d\udc98 Valentine's",
    "rule": {
     "type": "fixed",
     "month": 2,
@@ -36,7 +36,7 @@
   },
   {
    "key": "stpatricks",
-   "label": "☘️ St. Patrick's",
+   "label": "\u2618\ufe0f St. Patrick's",
    "rule": {
     "type": "fixed",
     "month": 3,
@@ -55,7 +55,7 @@
   },
   {
    "key": "easter",
-   "label": "🐣 Easter",
+   "label": "\ud83d\udc23 Easter",
    "rule": {
     "type": "easter"
    },
@@ -67,7 +67,7 @@
   },
   {
    "key": "mothersday",
-   "label": "💐 Mother's Day",
+   "label": "\ud83d\udc90 Mother's Day",
    "rule": {
     "type": "nth",
     "month": 5,
@@ -83,7 +83,7 @@
   },
   {
    "key": "memorialday",
-   "label": "🇺🇸 Memorial Day",
+   "label": "\ud83c\uddfa\ud83c\uddf8 Memorial Day",
    "rule": {
     "type": "last",
     "month": 5,
@@ -97,7 +97,7 @@
   },
   {
    "key": "fathersday",
-   "label": "👔 Father's Day",
+   "label": "\ud83d\udc54 Father's Day",
    "rule": {
     "type": "nth",
     "month": 6,
@@ -113,7 +113,7 @@
   },
   {
    "key": "july4th",
-   "label": "🎇 July 4th",
+   "label": "\ud83c\udf87 July 4th",
    "rule": {
     "type": "fixed",
     "month": 7,
@@ -130,7 +130,7 @@
   },
   {
    "key": "laborday",
-   "label": "🛠 Labor Day",
+   "label": "\ud83d\udee0 Labor Day",
    "rule": {
     "type": "nth",
     "month": 9,
@@ -145,7 +145,7 @@
   },
   {
    "key": "halloween",
-   "label": "🎃 Halloween",
+   "label": "\ud83c\udf83 Halloween",
    "page": true,
    "rule": {
     "type": "fixed",
@@ -166,7 +166,7 @@
   },
   {
    "key": "thanksgiving",
-   "label": "🦃 Thanksgiving",
+   "label": "\ud83e\udd83 Thanksgiving",
    "rule": {
     "type": "nth",
     "month": 11,
@@ -184,13 +184,13 @@
   },
   {
    "key": "christmas",
-   "label": "🎄 Christmas",
+   "label": "\ud83c\udf84 Christmas",
    "rule": {
     "type": "fixed",
     "month": 12,
     "day": 25
    },
-   "show_before_days": 14,
+   "show_before_days": 22,
    "hide_after_day": true,
    "keywords": [
     "christmas",
