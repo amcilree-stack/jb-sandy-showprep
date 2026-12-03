@@ -19,7 +19,17 @@
    "show_from": "2027-11-11",
    "hide_from": "2027-11-26",
    "visible": false,
-   "clips": 10,
+   "clips": 20,
+   "archived": true
+  },
+  {
+   "key": "christmas",
+   "label": "🎄 Christmas",
+   "date": "2026-12-25",
+   "show_from": "2026-12-11",
+   "hide_from": "2026-12-26",
+   "visible": false,
+   "clips": 19,
    "archived": true
   }
  ]

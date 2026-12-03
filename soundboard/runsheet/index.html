@@ -9,7 +9,7 @@ h2{font-size:18px;margin:26px 0 8px;padding:6px 12px;background:#ff6b2c;color:#f
 table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 3px #0001}
 th,td{text-align:left;padding:9px 12px;border-bottom:1px solid #e7eaf0;vertical-align:top}
 th{background:#eef1f7;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:#4a5568}
-td.day{font-weight:700;white-space:nowrap;width:90px}td.name{font-weight:700;width:30%}td.file{font-family:ui-monospace,Consolas,monospace;font-size:12.5px;color:#5b6576;width:26%;overflow-wrap:anywhere}
+td.day{font-weight:700;white-space:nowrap;width:90px}td.name{font-weight:700;width:32%}.orig{font-weight:400;font-size:11px;color:#8a93a3;font-family:ui-monospace,Consolas,monospace;overflow-wrap:anywhere}td.len{white-space:nowrap;font-weight:700}td.cue{font-style:italic}td.file{font-family:ui-monospace,Consolas,monospace;font-size:12.5px;color:#5b6576;width:26%;overflow-wrap:anywhere}
 tr:nth-child(even) td{background:#fafbfd}.empty{color:#5b6576;background:#fff;padding:18px;border-radius:10px}
 @media(max-width:700px){td.file{display:none}th.file{display:none}td.name{width:auto}}
 </style></head><body>
@@ -19,12 +19,16 @@ tr:nth-child(even) td{background:#fafbfd}.empty{color:#5b6576;background:#fff;pa
 (function(){
   var esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});};
   var DAYS=[["mon","Monday"],["tue","Tuesday"],["wed","Wednesday"],["thu","Thursday"],["fri","Friday"],["evergreen","Evergreen"]];
-  var one=function(t){t=String(t||"").replace(/\s+/g," ").trim();var s=t.split(/(?<=[.!?])\s/)[0];return s.length>140?s.slice(0,137).replace(/\s+\S*$/,"")+"…":s;};
-  Promise.all([fetch("/data/soundboard.json",{cache:"no-store"}).then(function(r){return r.json();}),fetch("/api/sb/state",{credentials:"same-origin"}).then(function(r){return r.ok?r.json():{overrides:{}};}).catch(function(){return{overrides:{}};})]).then(function(r){
-    var ov=r[1].overrides||{}, rows=(r[0].clips||[]).filter(function(c){return c.source_name==="Johnny";}).map(function(c){var o=ov[c.id]||{};return{day:o.board||(String(c.tag).indexOf("day-")===0?c.tag.slice(4):c.air_day),title:o.title||c.title,file:c.filename,about:one(o.desc||c.desc||c.transcript),gone:o.trashedAt||o.gone};}).filter(function(x){return!x.gone;});
+  var one=function(t){t=String(t||"").replace(/\s+/g," ").trim();var s=t.split(/(?<=[.!?])\s/)[0];return s.length>160?s.slice(0,157).replace(/\s+\S*$/,"")+"…":s;};
+  var mmss=function(d){d=Math.round(+d||0);return Math.floor(d/60)+":"+("0"+d%60).slice(-2);};
+  var J=function(u,o){return fetch(u,o||{cache:"no-store"}).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});};
+  Promise.all([J("/data/soundboard.json"),J("/api/sb/state",{credentials:"same-origin"}),J("/soundboard/runsheet/docx/index.json")]).then(function(r){
+    var ov=(r[1]&&r[1].overrides)||{}, sheets=(r[2]&&r[2].sheets)||[];
+    var rows=((r[0]&&r[0].clips)||[]).filter(function(c){return c.source_name==="Johnny";}).map(function(c){var o=ov[c.id]||{};return{day:o.board||(String(c.tag).indexOf("day-")===0?c.tag.slice(4):(c.holiday?"holiday":c.air_day)),title:o.title||c.title,file:c.filename,about:one(o.desc||c.desc||c.transcript),len:mmss(c.duration),cue:c.outcue||"",order:c.order||0,gone:o.trashedAt||o.gone};}).filter(function(x){return!x.gone;});
     var h="";
-    DAYS.forEach(function(d){var rs=rows.filter(function(x){return x.day===d[0];});if(!rs.length)return;
-      h+='<h2>'+d[1]+' · '+rs.length+'</h2><table><thead><tr><th>Day</th><th>New name</th><th class="file">Original file name</th><th>What it\'s about</th></tr></thead><tbody>'+rs.map(function(x){return'<tr><td class="day">'+d[1].slice(0,3)+'</td><td class="name">'+esc(x.title)+'</td><td class="file">'+esc(x.file)+'</td><td>'+esc(x.about)+'</td></tr>';}).join("")+'</tbody></table>';});
+    if(sheets.length){h+='<p class="note"><strong>Word run sheets (download):</strong> '+sheets.slice(0,7).map(function(s){return'<a href="/soundboard/runsheet/docx/'+encodeURIComponent(s.file)+'" download>'+esc(s.label)+" ("+s.count+")</a>";}).join(" &middot; ")+'</p>';}
+    DAYS.concat([["holiday","Holiday"]]).forEach(function(d){var rs=rows.filter(function(x){return x.day===d[0];}).sort(function(a,b){return a.order-b.order;});if(!rs.length)return;
+      h+='<h2>'+d[1]+' · '+rs.length+'</h2><table><thead><tr><th>New name</th><th>What it is</th><th>Length</th><th>Out-cue</th></tr></thead><tbody>'+rs.map(function(x){return'<tr><td class="name">'+esc(x.title)+'<div class="orig">'+esc(x.file)+'</div></td><td>'+esc(x.about)+'</td><td class="len">'+esc(x.len)+'</td><td class="cue">'+esc(x.cue)+'</td></tr>';}).join("")+'</tbody></table>';});
     document.getElementById("out").innerHTML=h||'<p class="empty">No Johnny cuts on the board right now.</p>';
   });
 })();
