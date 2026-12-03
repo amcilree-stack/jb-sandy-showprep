@@ -14,11 +14,20 @@ tr:nth-child(even) td{background:#fafbfd}.empty{color:#5b6576;background:#fff;pa
 @media(max-width:700px){td.file{display:none}th.file{display:none}td.name{width:auto}}
 </style></head><body>
 <header><h1>Johnny's <span>Run Sheet</span></h1><a href="/soundboard/">← Soundboard</a></header>
-<main><p class="note" id="stamp">Johnny's cuts on the soundboard, by the day they air. Updates automatically.</p><div id="out"><p class="empty">Loading…</p></div></main>
+<main><p class="note" id="stamp">Johnny's cuts on the soundboard, newest day first. Updates automatically.</p><div id="out"><p class="empty">Loading…</p></div></main>
 <script>
 (function(){
   var esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});};
-  var DAYS=[["mon","Monday"],["tue","Tuesday"],["wed","Wednesday"],["thu","Thursday"],["fri","Friday"],["evergreen","Evergreen"]];
+  var WEEK=[["mon","Monday"],["tue","Tuesday"],["wed","Wednesday"],["thu","Thursday"],["fri","Friday"]];
+  function daysNewestFirst(){
+    var w=new Intl.DateTimeFormat("en-US",{timeZone:"America/Chicago",weekday:"short"}).format(new Date());
+    var wd={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[w];
+    var start=(wd===0||wd===6)?5:wd; // weekend: Friday is the most recent air day
+    var out=[],i,d=start;
+    for(i=0;i<5;i++){ out.push(WEEK[d-1]); d=d===1?5:d-1; }
+    out.push(["evergreen","Evergreen"]);
+    return out;
+  }
   var one=function(t){t=String(t||"").replace(/\s+/g," ").trim();var s=t.split(/(?<=[.!?])\s/)[0];return s.length>160?s.slice(0,157).replace(/\s+\S*$/,"")+"…":s;};
   var mmss=function(d){d=Math.round(+d||0);return Math.floor(d/60)+":"+("0"+d%60).slice(-2);};
   var J=function(u,o){return fetch(u,o||{cache:"no-store"}).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});};
@@ -27,7 +36,7 @@ tr:nth-child(even) td{background:#fafbfd}.empty{color:#5b6576;background:#fff;pa
     var rows=((r[0]&&r[0].clips)||[]).filter(function(c){return c.source_name==="Johnny";}).map(function(c){var o=ov[c.id]||{};return{day:o.board||(String(c.tag).indexOf("day-")===0?c.tag.slice(4):(c.holiday?"holiday":c.air_day)),title:o.title||c.title,file:c.filename,about:one(o.desc||c.desc||c.transcript),len:mmss(c.duration),cue:c.outcue||"",order:c.order||0,gone:o.trashedAt||o.gone};}).filter(function(x){return!x.gone;});
     var h="";
     if(sheets.length){h+='<p class="note"><strong>Word run sheets (download):</strong> '+sheets.slice(0,7).map(function(s){return'<a href="/soundboard/runsheet/docx/'+encodeURIComponent(s.file)+'" download>'+esc(s.label)+" ("+s.count+")</a>";}).join(" &middot; ")+'</p>';}
-    DAYS.concat([["holiday","Holiday"]]).forEach(function(d){var rs=rows.filter(function(x){return x.day===d[0];}).sort(function(a,b){return a.order-b.order;});if(!rs.length)return;
+    daysNewestFirst().concat([["holiday","Holiday"]]).forEach(function(d){var rs=rows.filter(function(x){return x.day===d[0];}).sort(function(a,b){return a.order-b.order;});if(!rs.length)return;
       h+='<h2>'+d[1]+' · '+rs.length+'</h2><table><thead><tr><th>New name</th><th>What it is</th><th>Length</th><th>Out-cue</th></tr></thead><tbody>'+rs.map(function(x){return'<tr><td class="name">'+esc(x.title)+'<div class="orig">'+esc(x.file)+'</div></td><td>'+esc(x.about)+'</td><td class="len">'+esc(x.len)+'</td><td class="cue">'+esc(x.cue)+'</td></tr>';}).join("")+'</tbody></table>';});
     document.getElementById("out").innerHTML=h||'<p class="empty">No Johnny cuts on the board right now.</p>';
   });
