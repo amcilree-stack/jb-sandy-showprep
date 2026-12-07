@@ -2,6 +2,105 @@
  "note": "Bits farmed from other morning shows, rewritten as JB & Sandy Austin versions. Items older than 7 days drop to the archive. Newest first.",
  "items": [
   {
+   "id": "mojo-double-date-with-dad",
+   "added": "2026-12-07",
+   "show": "Mojo in the Morning",
+   "title": "Double date with Dad",
+   "how": "Friday (Dec 4) the room dug into a double date with Dad and the awkward, funny family dynamics that come with it.",
+   "ours": "Would Sandy survive a double date with Tricia's dad? JB's dad would order for everybody. Phones: Austin, what's the most awkward outing you've had with your parents?",
+   "url": "https://omny.fm/shows/mojo-in-the-morning/double-date-with-dad"
+  },
+  {
+   "id": "mojo-kev-ruined-dinner",
+   "added": "2026-12-07",
+   "show": "Mojo in the Morning",
+   "title": "Kev ruined Brad Galli's dinner",
+   "how": "Friday (Dec 4) the crew called out Kev for ruining Brad Galli's dinner and made him answer for it on the air.",
+   "ours": "Who at our table ruins dinner: JB sending food back, or Sandy talking through the whole meal? Phones: Austin, who ruined a nice dinner out for you?",
+   "url": "https://omny.fm/shows/mojo-in-the-morning/kev-ruined-brad-gallis-dinner"
+  },
+  {
+   "id": "joe-last-weekend-before-marriage",
+   "added": "2026-12-07",
+   "show": "The Joe Show",
+   "title": "Last weekend before the wedding",
+   "how": "Friday (Dec 4) Joe laid out his plans for his last weekend before he officially ties the knot, and the room weighed in.",
+   "ours": "Sandy and JB plan the perfect last single weekend in Austin: brisket, a Sixth Street lap or a nap. Phones: what did you do the weekend before your wedding?",
+   "url": "https://omny.fm/shows/the-joe-show/joes-last-weekend-before-marriage"
+  },
+  {
+   "id": "joe-aita-30-year-old-christmas-list",
+   "added": "2026-12-07",
+   "show": "The Joe Show",
+   "title": "AITA: the 30-year-old's Christmas list",
+   "how": "Friday (Dec 4) an Am I the A-Hole story: a mom refuses to buy anything off her grown son's Christmas list, and the room judged her.",
+   "ours": "Does a grown kid still get a Christmas list? Tricia's take vs. Sandy's. Phones: Austin, how old is too old to hand Mom a wish list?",
+   "url": "https://omny.fm/shows/the-joe-show/am-i-the-a-hole-30-year-old-christmas-list"
+  },
+  {
+   "id": "joe-jed-lunch-order",
+   "added": "2026-12-07",
+   "show": "The Joe Show",
+   "title": "The lunch order that went sour",
+   "how": "Friday (Dec 4) the crew went back and forth over a lunch order that went bad the afternoon before, with Jed denying he suggested it.",
+   "ours": "Who picks lunch at the station, and who takes the blame when it's bad? Phones: Austin, what's the worst group lunch order you got talked into at work?",
+   "url": "https://omny.fm/shows/the-joe-show/jed-denies-suggesting-it"
+  },
+  {
+   "id": "johnjay-shout-out-to-your-boss",
+   "added": "2026-12-07",
+   "show": "Johnjay & Rich",
+   "title": "Yell or shout out to your boss",
+   "how": "Friday (Dec 4) listeners called in with what they'd want to say to their boss on the air, yell or shout-out.",
+   "ours": "Holiday edition: thank the good boss or vent (keep it clean, no names). Phones: Austin, what would you say to your boss on the radio this morning?",
+   "url": "https://omny.fm/shows/johnjay-rich-on-demand/yell-or-shout-out-to-your-boss-on-our-show"
+  },
+  {
+   "id": "johnjay-worst-christmas-songs-science",
+   "added": "2026-12-07",
+   "show": "Johnjay & Rich",
+   "title": "Worst Christmas songs, according to science",
+   "how": "Friday (Dec 4) they ran through the worst Christmas songs ever, according to a science-backed list.",
+   "ours": "JB and Sandy each defend one song the list hates and name one to ban from Austin radio. Phones: what's the Christmas song you can't stand?",
+   "url": "https://omny.fm/shows/johnjay-rich-on-demand/worst-christmas-songs-ever-according-to-science"
+  },
+  {
+   "id": "johnjay-spotify-audio-twins",
+   "added": "2026-12-07",
+   "show": "Johnjay & Rich",
+   "title": "Finding our Spotify audio twins",
+   "how": "Friday (Dec 4) they went looking for their 'audio twins' on Spotify, people whose listening matches theirs.",
+   "ours": "Who's Austin's audio twin for JB, Sandy and Tricia? Phones: read us your top Spotify artist this year, and let's see who matches.",
+   "url": "https://omny.fm/shows/johnjay-rich-on-demand/we-want-to-find-our-audio-twins-on-spotify"
+  },
+  {
+   "id": "seacrest-cold-calls",
+   "added": "2026-12-07",
+   "show": "On Air with Ryan Seacrest",
+   "title": "Picking up the phone for cold calls",
+   "how": "Friday (Dec 4) after Ryan's Ulta haul and Jingle Ball talk, the show picked up the phone and made some cold calls.",
+   "ours": "Sandy cold-calls an Austin business for a random holiday question live. Phones: what's the oddest cold call you ever got, or made for work?",
+   "url": "https://omny.fm/shows/on-air-with-ryan-seacrest/beauty-hauls-jingle-ball-cold-calls"
+  },
+  {
+   "id": "elvis-crappy-holiday-bonus",
+   "added": "2026-12-07",
+   "show": "Elvis Duran and the Morning Show",
+   "title": "The crappy holiday bonus",
+   "how": "Friday's (Dec 4) Around the Room: Skeery's friend got a crappy holiday bonus, plus Sam is still eating Thanksgiving leftovers.",
+   "ours": "Fruitcake, a jelly-of-the-month club, a gift card to a closed restaurant. Phones: Austin, what's the worst holiday bonus or work gift you ever got?",
+   "url": "https://omny.fm/shows/elvis-duran-and-the-morning-show-on-demand/around-the-room-sam-is-still-eating-leftovers"
+  },
+  {
+   "id": "elvis-man-or-woman-boss",
+   "added": "2026-12-07",
+   "show": "Elvis Duran and the Morning Show",
+   "title": "Harder to work for a man or a woman?",
+   "how": "Friday (Dec 4) the room debated whether it's harder to work for a man or a woman, alongside Elvis's weird dream and a Toys for Tots recap.",
+   "ours": "Tricia, JB and Sandy each share the best and worst boss they've had. Phones: Austin, what made your best boss great?",
+   "url": "https://omny.fm/shows/elvis-duran-and-the-morning-show-on-demand/full-show-the-day-someone-thought-we-were-pre-recorded"
+  },
+  {
    "id": "mojo-worst-gift-hiding-spot",
    "added": "2026-12-04",
    "show": "Mojo in the Morning",
@@ -3099,13 +3198,13 @@
   }
  ],
  "pick": {
-  "date": "2026-12-04",
-  "show": "Elliot in the Morning",
-  "market": "Washington, D.C. (DC101), rock",
-  "title": "Fence poetry",
-  "how": "On Wednesday's show (Dec 2) Elliot and the crew talked about a neighbor putting magnetic-poetry-style words on an outside fence, and the annoyance it caused next door.",
-  "ours": "Neighborhood feuds in Cedar Park and Round Rock: the HOA letter, the holiday lights that blind you, the fence art. Phones: Austin, what's your neighbor doing that drives you nuts?",
-  "url": "https://omny.fm/shows/elliot-in-the-morning/eitm-fence-poetry-12-2-26"
+  "date": "2026-12-07",
+  "show": "The Jubal Show",
+  "market": "Seattle (Move 106.1 KQMV), CHR/pop",
+  "title": "Fixing the Hallmark Christmas movie",
+  "how": "In a Dec 2 bonus episode Jubal took on the Hallmark Christmas movie formula (the heroine choosing between a promotion and the guy with the Christmas tree farm) and pitched his own ending.",
+  "ours": "JB, Sandy and Tricia pitch an Austin Hallmark movie: big-city girl comes home to Dripping Springs and falls for the guy who runs the Christmas light display. Phones: how should a Hallmark movie end for once?",
+  "url": "https://omny.fm/shows/the-jubal-show/bonus-meet-the-cast-jubal-has-a-bone-to-pick-with-hallmark-christmas-movies"
  },
  "pick_history": [
   {
@@ -3305,6 +3404,12 @@
    "show": "Elliot in the Morning",
    "format": "Rock",
    "market": "Washington, D.C. (DC101)"
+  },
+  {
+   "date": "2026-12-07",
+   "show": "The Jubal Show",
+   "format": "CHR/pop",
+   "market": "Seattle (Move 106.1 KQMV)"
   }
  ]
 }
