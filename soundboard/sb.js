@@ -53,7 +53,7 @@
   function tagBoard(tag) {
     var t = String(tag || "").toLowerCase().replace(/^#/, "");
     if (!t || t === "1day") return "daily";
-    if (t === "evergreen" || t === "beds") return t;
+    if (t === "evergreen" || t === "beds" || t === "jingle") return t;
     if (/^day-(mon|tue|wed|thu|fri)$/.test(t)) return t.slice(4);
     if (t.indexOf("holiday-") === 0) return "holiday-" + holKey(t.slice(8));
     return "daily";
@@ -84,16 +84,16 @@
   }
   function tabs(clips) {
     var now = Date.now();
-    var t = [["daily", "Daily"], ["mon", "Mon"], ["tue", "Tue"], ["wed", "Wed"], ["thu", "Thu"], ["fri", "Fri"], ["evergreen", "Evergreen"], ["beds", "Beds"]];
+    var t = [["daily", "Daily"], ["mon", "Mon"], ["tue", "Tue"], ["wed", "Wed"], ["thu", "Thu"], ["fri", "Fri"], ["evergreen", "Evergreen"], ["beds", "Beds"], ["jingle", "Jingle"]];
     (PAGES ? PAGES.map(function (p) { return [p.key, p.label]; }) : HOL).forEach(function (h) { if (holVisible(h[0], now)) t.push(["holiday-" + h[0], h[1], 1]); });
     t.push(["archive", "Archive"], ["trash", "🗑 Trash"]);
     return t.map(function (x) { return { id: x[0], label: x[1], hol: !!x[2], n: clips.filter(function (c) { return c.board === x[0]; }).length }; });
   }
-  var WD = { mon: "Monday", tue: "Tuesday", wed: "Wednesday", thu: "Thursday", fri: "Friday" };
-  var NOTES = { mon: "Johnny's cuts airing Monday.", tue: "Johnny's cuts airing Tuesday.", wed: "Johnny's cuts airing Wednesday.", thu: "Johnny's cuts airing Thursday.", fri: "Johnny's cuts airing Friday.", daily: "Clears 24 hours after 12:01 AM the day after the link was added, then sits in Archive for 7 days.", evergreen: "Never expires.", beds: "Beds and stingers.", archive: "Expired Daily clips. Deleted after 7 days unless you tap Keep → Evergreen.", trash: "Deleted clips stay here 7 days. Restore to put one back." };
+  var WD = { mon: "Monday", tue: "Tuesday", wed: "Wednesday", thu: "Thursday", fri: "Friday", jingle: "Jingle" };
+  var NOTES = { mon: "Johnny's cuts airing Monday.", tue: "Johnny's cuts airing Tuesday.", wed: "Johnny's cuts airing Wednesday.", thu: "Johnny's cuts airing Thursday.", fri: "Johnny's cuts airing Friday.", daily: "Clears 24 hours after 12:01 AM the day after the link was added, then sits in Archive for 7 days.", evergreen: "Never expires.", beds: "Beds and stingers.", jingle: "Station jingles. Stays on this page; never cleared on Sunday.", archive: "Expired Daily clips. Deleted after 7 days unless you tap Keep → Evergreen.", trash: "Deleted clips stay here 7 days. Restore to put one back." };
   function fmtDur(s) { if (!s && s !== 0) return "–:––"; s = Math.round(s); return Math.floor(s / 60) + ":" + ("0" + s % 60).slice(-2); }
   function boardOptions(includeDaily) {
-    var now = Date.now(), o = [["daily", "Daily (#1day)"], ["mon", "Monday"], ["tue", "Tuesday"], ["wed", "Wednesday"], ["thu", "Thursday"], ["fri", "Friday"], ["evergreen", "Evergreen"], ["beds", "Beds & stingers"]];
+    var now = Date.now(), o = [["daily", "Daily (#1day)"], ["mon", "Monday"], ["tue", "Tuesday"], ["wed", "Wednesday"], ["thu", "Thursday"], ["fri", "Friday"], ["evergreen", "Evergreen"], ["beds", "Beds & stingers"], ["jingle", "Jingle"]];
     if (PAGES) { PAGES.forEach(function (p) { if (holVisible(p.key, now)) { var s = p.date.split("-").map(Number); o.push(["holiday-" + p.key, "Holiday – " + p.label.replace(/^\S+\s/, "") + " (" + new Date(Date.UTC(s[0], s[1] - 1, s[2])).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" }) + ")"]); } }); return o; }
     HOL.forEach(function (h) { var w = holWindow(h[0], now); var d = w ? new Date(Date.UTC(w.date[0], w.date[1] - 1, w.date[2])).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" }) : ""; o.push(["holiday-" + h[0], "Holiday – " + h[1].replace(/^\S+\s/, "") + (d ? " (" + d + ")" : "")]); });
     return o;
@@ -233,7 +233,7 @@
     if (clip) { f.title.value = clip.title || ""; f.desc.value = clip.desc || ""; f.outcue.value = clip.outcue || ""; f.board.value = clip.base; $("ffile").textContent = clip.kind === "doc" ? "From the Show Ideas doc. A board picked here wins over the doc tag." : "Uploaded clip"; }
     else {
       f.reset(); $("fboard").innerHTML = boardOptions().map(function (o) { return '<option value="' + o[0] + '">' + esc(o[1]) + "</option>"; }).join("");
-      f.board.value = /^holiday-/.test(tab) || ["evergreen", "beds"].indexOf(tab) >= 0 ? tab : "daily";
+      f.board.value = /^holiday-/.test(tab) || ["evergreen", "beds", "jingle"].indexOf(tab) >= 0 ? tab : "daily";
       f.title.value = file.name.replace(/\.(mp3|wav)$/i, "").replace(/[_-]+/g, " ");
       $("ffile").textContent = "📄 " + file.name + " · " + (file.size / 1048576).toFixed(1) + " MB";
     }
@@ -307,7 +307,7 @@
     }
     var t = e.target.closest("button"); if (!t) return; var d = t.dataset;
     if (t.id === "addpad") { addEmpty(); return; }
-    if (d.tab) { tab = d.tab; q = ""; $("q").value = ""; render(); }
+    if (d.tab) { tab = d.tab; q = ""; $("q").value = ""; if (history.replaceState) history.replaceState(null, "", "#" + tab); else location.hash = tab; render(); }
     else if (d.play) play(d.play);
     else if (d.fade) fade(d.fade);
     else if (d.fav) { var c = find(d.fav); patch(d.fav, { fav: !c.fav }); }
@@ -327,6 +327,6 @@
   });
   setInterval(render, 60000);
   window.__sb = { holVisible: holVisible, dailyStart: dailyStart, tagBoard: tagBoard, holWindow: holWindow };
-  if (/^#(daily|mon|tue|wed|thu|fri|evergreen|beds|archive|trash)$/.test(location.hash)) tab = location.hash.slice(1);
+  if (/^#(daily|mon|tue|wed|thu|fri|evergreen|beds|jingle|archive|trash)$/.test(location.hash)) tab = location.hash.slice(1);
   load();
 })();

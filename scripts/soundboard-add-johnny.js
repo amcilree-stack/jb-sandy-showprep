@@ -4,11 +4,14 @@
    Usage: node scripts/soundboard-add-johnny.js <stage-folder> [--date YYYY-MM-DD] [--plan filing_plan.json] [--weekday mon|tue|wed|thu|fri]
                                                 [--holiday <key>|none] [--subject "email subject"] [--no-publish] [--dry-run]
           node scripts/soundboard-add-johnny.js --upkeep [--date YYYY-MM-DD] [--no-publish]   (daily: holiday pages show/hide/archive, then deploy if changed)
-     --weekday       force the weekday page (default: the weekday the cuts were RECEIVED = --date; Sat/Sun -> Mon)
+     --weekday       force the weekday page (default: from the email received time; see 10:00 AM CT rule below)
      --holiday       force every cut onto one holiday page (key from data/holidays.json), or "none" to turn detection off.
                      Default: detect per cut from the filename/title/runsheet text and --subject using data/holidays.json keywords.
                      Holiday cuts get tag holiday-<key> (no weekday page); the page is created (page: true) on first use.
                      Holiday pages show 14 days before the date, hide the day after, and are archived (data/holiday-archive/) until next year.
+   Our site only (Dec 7 2026): weekday cuts received at or before 10:00 AM CT go on that day's page; after 10:00 AM go on the next show day's page
+   (Mon 10:01 -> Tuesday; Fri after 10 AM, Sat or Sun -> Monday). Jingles (jbs_jingle_* / Jingles folder / jingle type token, not 'Jingle Bell' songs)
+   go on the Jingle page (never Sunday-cleared). Weekday pads get air_date so Sunday clear only expires the past week's pads.
    Weekday cuts get only their day-<dow> board tag (no Evergreen/other tag) so the Sunday clear (soundboard-sunday-clear.js) expires them.
      <stage-folder>  e.g. /workspace/johnnys-cuts/stage-2026-10-09-friday-nugs (searched recursively for .mp3/.wav)
      --date          day the cuts are for (default: from "Oct D" / YYYY-MM-DD in the folder path, else today CT)
@@ -28,7 +31,7 @@ const D = require("./lib/docs");
 const ROOT = path.join(__dirname, "..");
 const argv = process.argv.slice(2);
 const opt = (k) => { const i = argv.indexOf(k); return i >= 0 ? argv[i + 1] : null; };
-const VALOPTS = ["--date", "--plan", "--weekday", "--holiday", "--subject"];
+const VALOPTS = ["--date", "--plan", "--weekday", "--holiday", "--subject", "--received"];
 const DIR = argv.find((a, i) => !a.startsWith("--") && !VALOPTS.includes(argv[i - 1]));
 const DRY = argv.includes("--dry-run");
 const HOLS = require("./lib/holidays");
@@ -70,22 +73,76 @@ else {
   for (const c of cands) { try { const j = JSON.parse(fs.readFileSync(path.join(jd, c), "utf8")); const arr = Array.isArray(j) ? j : j.files || []; const n = arr.filter((x) => names.has(x.filename)).length; if (n > bestN) { best = arr; bestN = n; } } catch (e) { /* */ } }
   if (best) plan = best;
 }
-const planOf = (fn) => plan.find((x) => x.filename === fn) || {};
+const planOf = (fn) => plan.find((x) => x.filename === fn || x.name === fn) || {};
 
 const LL = /last[\s_-]*laugh|quarter[\s_-]*after/i;
 function isLastLaugh(f) { const p = planOf(path.basename(f)); if ((/drop/i.test(path.basename(f)) || /^sunny_quarter/i.test(path.basename(f)))) return true; return LL.test(path.relative(DIR, f)) || LL.test(p.group || "") || LL.test(p.rel || "") || /last laugh/i.test(p.category || p.section || ""); }
 
-/* Sandy's rule (Oct 22 2026): the page is the weekday the cuts were RECEIVED (--date), Sat/Sun -> Monday; --weekday overrides. */
+/* Our site only (Dec 7 2026): page comes from the email's received time (filing_plan received_at or --received).
+   Weekday at or before 10:00 AM CT -> that day; after 10:00 AM -> next show day (Mon 10:01 -> Tue; Fri after 10 / Sat / Sun -> Mon).
+   --weekday overrides the weekday page. Holiday cuts still go to their holiday page. */
 const DAYS = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"];
 const DAYRE = /^(mon|tues?|wed(nes)?|thu(rs?)?|fri)(day)?$/i;
-function airDay(fn, p) {
-  if (WEEKDAY) return WEEKDAY;
-  if (true) { const d = new Date(DATE + "T12:00:00Z").getUTCDay(); return d === 0 || d === 6 ? "mon" : DAYS[d]; }
-  for (const sec of fn.replace(/\.(mp3|wav)$/i, "").split("_")) { const t = sec.trim(); if (DAYRE.test(t)) return t.slice(0, 3).toLowerCase(); }
-  for (const v of [p.air_day, p.airday, p.category, p.group]) { const m = String(v || "").match(/\b(mon|tue|wed|thu|fri)[a-z]*day\b/i); if (m && (v === p.air_day || v === p.airday || DAYRE.test(String(v).trim()))) return m[1].toLowerCase(); }
-  const d = new Date(DATE + "T12:00:00Z").getUTCDay();
-  return d === 0 || d === 6 ? "mon" : DAYS[d];
+function ctPartsOf(d) {
+  const p = {};
+  new Intl.DateTimeFormat("en-US", { timeZone: "America/Chicago", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23" }).formatToParts(d).forEach((x) => { p[x.type] = x.value; });
+  return { y: +p.year, m: +p.month, day: +p.day, hh: +p.hour, mm: +p.minute, ss: +p.second };
 }
+function ymd(y, m, d) { return y + "-" + String(m).padStart(2, "0") + "-" + String(d).padStart(2, "0"); }
+function addDaysUTC(y, m, d, n) { const x = new Date(Date.UTC(y, m - 1, d + n)); return [x.getUTCFullYear(), x.getUTCMonth() + 1, x.getUTCDate(), DAYS[x.getUTCDay()]]; }
+function loadReceivedIso() {
+  const arg = opt("--received"); if (arg) return arg;
+  const tryPlan = (j) => { if (j && typeof j === "object" && !Array.isArray(j) && (j.received_at || j.received)) return j.received_at || j.received; return null; };
+  try { if (planArg) { const j = JSON.parse(fs.readFileSync(planArg, "utf8")); const v = tryPlan(j); if (v) return v; } } catch (e) { /* */ }
+  const fp = path.join(path.resolve(DIR), "filing_plan.json");
+  try { if (fs.existsSync(fp)) { const v = tryPlan(JSON.parse(fs.readFileSync(fp, "utf8"))); if (v) return v; } } catch (e) { /* */ }
+  return null;
+}
+let RECEIVED_ISO = loadReceivedIso();
+function targetAir() {
+  const t = RECEIVED_ISO ? new Date(RECEIVED_ISO) : new Date(DATE + "T15:00:00Z"); // 9 AM CT-ish fallback if no timestamp (CST); DST still lands before 10 AM
+  const p = isNaN(t) ? ctPartsOf(new Date(DATE + "T15:00:00Z")) : ctPartsOf(t);
+  const dow = new Date(Date.UTC(p.y, p.m - 1, p.day)).getUTCDay(); // calendar dow of the CT date
+  const after = (p.hh > 10) || (p.hh === 10 && (p.mm > 0 || p.ss > 0));
+  let y = p.y, m = p.m, d = p.day, dayName;
+  if (WEEKDAY) {
+    const want = ["sun","mon","tue","wed","thu","fri","sat"].indexOf(WEEKDAY);
+    let n = (want - dow + 7) % 7; if (n === 0 && after && dow >= 1 && dow <= 5) { /* weekday override keeps that named page; air date on or after received */ }
+    [y, m, d, dayName] = addDaysUTC(p.y, p.m, p.day, (want - dow + 7) % 7);
+    return { page: WEEKDAY, airDate: ymd(y, m, d), receivedAt: RECEIVED_ISO || null };
+  }
+  if (dow === 0 || dow === 6) {
+    [y, m, d, dayName] = addDaysUTC(p.y, p.m, p.day, dow === 0 ? 1 : 2);
+  } else if (after) {
+    [y, m, d, dayName] = addDaysUTC(p.y, p.m, p.day, dow === 5 ? 3 : 1);
+  } else {
+    dayName = DAYS[dow];
+  }
+  return { page: dayName, airDate: ymd(y, m, d), receivedAt: RECEIVED_ISO || (DATE + "T09:00:00-06:00") };
+}
+const AIR = targetAir();
+console.log("received", RECEIVED_ISO || "(none, using " + DATE + " before 10 AM)", "->", AIR.page, "air", AIR.airDate);
+function isJingle(f, fn) {
+  const rel = path.relative(DIR, f).toLowerCase();
+  if (/(^|[\\/])jingles?([\\/]|$)/i.test(rel)) return true;
+  const n = fn.toLowerCase();
+  if (/jingle\s*bell/.test(n)) return false;
+  return /(^|[_ \-])jingle([_ \-]|$)/.test(n);
+}
+function padLabel(t) {
+  let s = String(t || "").replace(/\s+/g, " ").replace(/ – /g, " - ").trim();
+  if (s.includes(" - ")) {
+    const i = s.indexOf(" - "); const src = s.slice(0, i).trim(); const line = s.slice(i + 3).trim();
+    const sw = src.split(" ").filter(Boolean), lw = line.split(" ").filter(Boolean);
+    if (sw.length && lw.length && sw.length + lw.length <= 4) return sw.concat(lw).join(" ");
+    if (lw.length && lw.length <= 4) return line;
+    if (sw.length === 1 && lw.length > 4) return [src].concat(lw.slice(-(4 - 1))).join(" ");
+    return lw.slice(0, 4).join(" ");
+  }
+  const w = s.split(" ").filter(Boolean);
+  return w.length > 4 ? w.slice(0, 4).join(" ") : s;
+}
+function airDay(fn, p) { return AIR.page; }
 /* short human title from the runsheet description, else the transcript, else the filename */
 function humanTitle(fn, p, transcript) {
   const clean = (t) => t.replace(/["“”]/g, "'").replace(/\s+/g, " ").trim();
@@ -127,22 +184,30 @@ for (const f of files) {
   const sum = md5(f);
   if (data.clips.some((c) => c.md5 === sum || (c.source_name === "Johnny" && c.filename === fn && (c.filed || c.added) === DATE))) { dupes++; console.log("  = already on the board:", fn); continue; }
   const p = planOf(fn);
-  const hol = HOLOPT === "none" ? null : HOLOPT || HOLS.detect([fn, path.relative(DIR, f), p.description, p.group, p.category, SUBJECT].join(" "), HCFG.holidays);
-  const board = hol ? "holiday-" + hol : airDay(fn, p);
-  if (DRY) { console.log(`  would add [${board}]: ${humanTitle(fn, p, p.transcript_full || p.transcript_tail)}   ← ${fn}`); added++; continue; }
+  const jingle = isJingle(f, fn);
+  const hol = jingle ? null : (HOLOPT === "none" ? null : HOLOPT || HOLS.detect([fn, path.relative(DIR, f), p.description, p.group, p.category, SUBJECT].join(" "), HCFG.holidays));
+  const board = hol ? "holiday-" + hol : (jingle ? "jingle" : airDay(fn, p));
+  const titleFull = humanTitle(fn, p, p.transcript_full || p.transcript_tail);
+  if (DRY) { console.log(`  would add [${board}]: ${padLabel(titleFull)}   ← ${fn}`); added++; continue; }
   const id = "johnny-" + sum.slice(0, 10);
   const ext = /\.wav$/i.test(fn) ? "wav" : "mp3";
   const file = `sb-audio/${id}.${ext}`;
   fs.copyFileSync(f, path.join(ROOT, file));
   const oc = spawnSync("python3", [path.join(__dirname, "outcue.py"), f], { encoding: "utf8", timeout: 900000 });
   let tr = {}; try { tr = JSON.parse(oc.stdout); } catch (e) { /* */ }
-  const day = hol ? null : airDay(fn, p);
+  const day = hol || jingle ? null : airDay(fn, p);
   if (hol) { const h = HCFG.holidays.find((x) => x.key === hol); if (!h.page) { h.page = true; h.page_created = DATE; HOLS.save(HCFG); console.log("  * created holiday page:", h.label); } }
-  data.clips.push({ id, source_name: "Johnny", url: "", tag: hol ? "holiday-" + hol : "day-" + day, ...(hol ? { holiday: hol } : { air_day: day }), filed: DATE, title: humanTitle(fn, p, tr.text), raw_title: titleOf(fn), desc: p.description || "", added: DATE,
+  const title = padLabel(humanTitle(fn, p, tr.text));
+  const rec = {};
+  if (hol) rec.holiday = hol;
+  else if (jingle) { /* Jingle page: no air_day */ }
+  else { rec.air_day = day; rec.air_date = AIR.airDate; }
+  if (AIR.receivedAt) rec.received_at = AIR.receivedAt;
+  data.clips.push({ id, source_name: "Johnny", url: "", tag: hol ? "holiday-" + hol : (jingle ? "jingle" : "day-" + day), ...rec, filed: DATE, title, raw_title: titleOf(fn), desc: p.description || "", added: DATE,
     file, filename: fn, md5: sum, duration: probe(f), outcue: tr.outcue || p.outcue || null, transcript: (tr.text || "").slice(0, 2000),
     head_ok: tr.head_ok !== false, tail_ok: tr.tail_ok !== false, status: "ok" });
   added++;
-  console.log("  + added [" + (day || "holiday-" + hol) + "]:", humanTitle(fn, p, tr.text), "·", (tr.outcue || p.outcue || "no out cue"));
+  console.log("  + added [" + (day || (jingle ? "jingle" : "holiday-" + hol)) + "]:", title, "·", (tr.outcue || p.outcue || "no out cue"));
   fs.writeFileSync(dataPath, JSON.stringify(data, null, 1) + "\n"); // save as we go (resumable)
 }
 console.log(`johnny → soundboard (${DATE}): ${added} added, ${skippedLL} Last Laugh skipped, ${dupes} already there`);
