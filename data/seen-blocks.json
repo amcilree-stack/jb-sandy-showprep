@@ -1,7 +1,7 @@
 {
  "note": "Fingerprints of doc content already handled. sync-docs.js treats anything not listed here as new.",
  "ideas": {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "lines": [
    "0f5dcfec1caf",
    "e4f4aee52bbc",
@@ -654,15 +654,17 @@
    "a8176c8f4efc",
    "2c148ea847fe",
    "3a80126addb5",
-   "c43abfb98408"
+   "c43abfb98408",
+   "42718319d6cb",
+   "6e3b4e9f4857"
   ],
-  "last_new": "2026-12-03"
+  "last_new": "2026-12-07"
  },
  "stories": {
   "updated": "2026-10-04",
   "doc_hash": "811260ed6667b43a",
   "last_changed": "2026-10-07",
-  "last_checked": "2026-12-06",
+  "last_checked": "2026-12-07",
   "unchanged_since_last_check": true,
   "headlines": [
    "407e21253882",

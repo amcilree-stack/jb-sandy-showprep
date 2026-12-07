@@ -2,6 +2,36 @@
  "doc": "https://docs.google.com/document/d/1DT2dLgDE7Hg_TdkzAmNEQKpL1m89vXj6-RyxtHeQQvw/export?format=txt",
  "items": [
   {
+   "id": "pretty-sure-i-just-saw-billy-evans-at-the-car-wash",
+   "title": "Pretty sure I just saw Billy Evans at the car wash.",
+   "body": null,
+   "doc_text": "Pretty sure I just saw Billy Evans at the car wash. Elizabeth Holmes boyfriend.",
+   "added": "2026-12-07",
+   "links": [],
+   "social": [],
+   "doc_lines": [
+    "42718319d6cb"
+   ]
+  },
+  {
+   "id": "robotaxis-are-now-in-round-rock-cedar-par-and-leander",
+   "title": "Robotaxis are now in Round Rock, Cedar Par and Leander",
+   "body": null,
+   "doc_text": "Robotaxis are now in Round Rock, Cedar Par and Leander",
+   "added": "2026-12-07",
+   "links": [
+    {
+     "url": "https://www.statesman.com/business/article/tesla-robotaxi-round-rock-cedar-park-leander-22564912.php",
+     "label": "Robotaxis are now in Round Rock, Cedar Par and Leander"
+    }
+   ],
+   "social": [],
+   "doc_lines": [
+    "6e3b4e9f4857"
+   ],
+   "partial": "Added to an existing note in the doc"
+  },
+  {
    "id": "jb-and-sandy-with-shit-pinned-to-them",
    "title": "JB and Sandy with shit pinned to them",
    "body": null,
