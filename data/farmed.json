@@ -2,6 +2,105 @@
  "note": "Bits farmed from other morning shows, rewritten as JB & Sandy Austin versions. Items older than 7 days drop to the archive. Newest first.",
  "items": [
   {
+   "id": "mojo-group-chat-etiquette",
+   "added": "2026-12-08",
+   "show": "Mojo in the Morning",
+   "title": "Group chat etiquette",
+   "how": "Monday (Dec 7) the room laid out the unwritten rules of the group chat, from who's allowed to mute it to what turns it into chaos.",
+   "ours": "What's JB's worst group chat crime: replying 'k' or leaving people on read? Phones: Austin, what's the one group chat rule everybody keeps breaking?",
+   "url": "https://omny.fm/shows/mojo-in-the-morning/group-chat-etiquette"
+  },
+  {
+   "id": "mojo-cleaners-kev-pay",
+   "added": "2026-12-08",
+   "show": "Mojo in the Morning",
+   "title": "If the cleaners can't get it out, should Kev pay?",
+   "how": "Monday (Dec 7) the crew put Kev on trial over a stain the dry cleaners couldn't get out and debated whether he has to pay up.",
+   "ours": "Sandy borrows Tricia's jacket and the stain won't come out. Who pays? Phones: Austin, did you ever have to replace something you borrowed and ruined?",
+   "url": "https://omny.fm/shows/mojo-in-the-morning/if-the-cleaners-cant-get-it-out-should-kev-have-to-pay"
+  },
+  {
+   "id": "mojo-dads-marriage-advice",
+   "added": "2026-12-08",
+   "show": "Mojo in the Morning",
+   "title": "What Mojo's dad told him before getting married",
+   "how": "Monday (Dec 7) Mojo shared the advice his dad gave him right before his wedding and the room compared notes.",
+   "ours": "What did JB's dad tell him before the wedding, and did Sandy listen to anybody? Phones: Austin, what's the best (or worst) advice a parent gave you before you got married?",
+   "url": "https://omny.fm/shows/mojo-in-the-morning/what-mojos-dad-told-him-before-getting-married"
+  },
+  {
+   "id": "joe-best-holiday-drink",
+   "added": "2026-12-08",
+   "show": "The Joe Show",
+   "title": "The best holiday drink of all time",
+   "how": "Monday (Dec 7) they went around the room and each person named the best holiday drink ever.",
+   "ours": "JB, Sandy and Tricia each crown a holiday drink: eggnog, Shiner Holiday Cheer or hot cocoa from Trail of Lights? Phones: Austin, what's the best holiday drink of all time?",
+   "url": "https://omny.fm/shows/the-joe-show/the-best-holiday-drink-goes-to"
+  },
+  {
+   "id": "joe-office-pie-thief",
+   "added": "2026-12-08",
+   "show": "The Joe Show",
+   "title": "Who stole Flip's pie at the Christmas party?",
+   "how": "Monday (Dec 7) the show went on a search-and-rescue mission after someone walked off with a coworker's pie at the Christmas party.",
+   "ours": "Who in our building takes food home from the office party? JB swears it's not him. Phones: Austin, what did somebody swipe from your office party?",
+   "url": "https://omny.fm/shows/the-joe-show/they-stole-flips-pie"
+  },
+  {
+   "id": "joe-joy-watching-others",
+   "added": "2026-12-08",
+   "show": "The Joe Show",
+   "title": "More fun watching someone else enjoy it",
+   "how": "Monday (Dec 7) the room debated whether you get more joy out of watching someone else experience something than doing it yourself.",
+   "ours": "Sandy loves watching people open gifts more than opening his own; JB wants his own presents. Phones: Austin, what's more fun to watch someone else do than to do yourself?",
+   "url": "https://omny.fm/shows/the-joe-show/watching-others-is-more-fun"
+  },
+  {
+   "id": "joe-sneakers-at-wedding",
+   "added": "2026-12-08",
+   "show": "The Joe Show",
+   "title": "Sneakers aren't allowed at Joe's wedding",
+   "how": "Monday (Dec 7), days before Joe's wedding, the show argued over guests who plan to show up in sneakers.",
+   "ours": "Is it OK to wear sneakers to a wedding in Austin, or boots only? Tricia has opinions. Phones: what's the most underdressed thing you've seen at a wedding?",
+   "url": "https://omny.fm/shows/the-joe-show/dont-wear-sneakers-to-a-wedding"
+  },
+  {
+   "id": "johnjay-office-party-era-over",
+   "added": "2026-12-08",
+   "show": "Johnjay & Rich",
+   "title": "The office Christmas party era is over",
+   "how": "Monday (Dec 7) they admitted they're kind of over the work Christmas party (and so is the company), which turned into how fast December is flying by.",
+   "ours": "Are office Christmas parties dead? JB misses the open bar; Sandy is happy to skip it. Phones: Austin, is your work still doing a Christmas party this year?",
+   "url": "https://omny.fm/shows/johnjay-rich-on-demand/the-office-christmas-party-era-is-over"
+  },
+  {
+   "id": "johnjay-insulting-gifts",
+   "added": "2026-12-08",
+   "show": "Johnjay & Rich",
+   "title": "Insulting gifts: don't be that person",
+   "how": "Monday (Dec 7) the show traded the gifts that came off as an insult, with a 'don't be that person' warning for this season.",
+   "ours": "A gym membership from your spouse? A diet book from Mom? Phones: Austin, what's the most insulting gift anybody ever gave you?",
+   "url": "https://omny.fm/shows/johnjay-rich-on-demand/insulting-gifts-dont-be-that-person"
+  },
+  {
+   "id": "elvis-who-gets-the-armrest",
+   "added": "2026-12-08",
+   "show": "Elvis Duran and the Morning Show",
+   "title": "Who gets the airplane armrest?",
+   "how": "Monday (Dec 7) in Around the Room, Gandhi started a debate over airplane armrest etiquette and the room picked sides.",
+   "ours": "Middle seat on a Southwest flight out of AUS: who gets the armrest? JB says it's his. Phones: Austin, settle it. Who owns the armrest?",
+   "url": "https://omny.fm/shows/elvis-duran-and-the-morning-show-on-demand/around-the-room-who-gets-the-armrest"
+  },
+  {
+   "id": "seacrest-elevator-snubbed",
+   "added": "2026-12-08",
+   "show": "On Air with Ryan Seacrest",
+   "title": "Have you ever been elevator snubbed?",
+   "how": "Monday (Dec 7) Sisanie told how someone watched her struggle to get to the elevator and let the doors close anyway, then asked listeners for theirs.",
+   "ours": "Do you hold the elevator or let it go? Sandy always hits the button; JB pretends he can't find it. Phones: Austin, have you been elevator snubbed?",
+   "url": "https://omny.fm/shows/on-air-with-ryan-seacrest/have-you-ever-been-elevator-snubbed"
+  },
+  {
    "id": "mojo-double-date-with-dad",
    "added": "2026-12-07",
    "show": "Mojo in the Morning",
@@ -3198,13 +3297,13 @@
   }
  ],
  "pick": {
-  "date": "2026-12-07",
-  "show": "The Jubal Show",
-  "market": "Seattle (Move 106.1 KQMV), CHR/pop",
-  "title": "Fixing the Hallmark Christmas movie",
-  "how": "In a Dec 2 bonus episode Jubal took on the Hallmark Christmas movie formula (the heroine choosing between a promotion and the guy with the Christmas tree farm) and pitched his own ending.",
-  "ours": "JB, Sandy and Tricia pitch an Austin Hallmark movie: big-city girl comes home to Dripping Springs and falls for the guy who runs the Christmas light display. Phones: how should a Hallmark movie end for once?",
-  "url": "https://omny.fm/shows/the-jubal-show/bonus-meet-the-cast-jubal-has-a-bone-to-pick-with-hallmark-christmas-movies"
+  "date": "2026-12-08",
+  "show": "The Rich Eisen Show",
+  "market": "National syndication (Los Angeles; Roku Channel), sports talk",
+  "title": "Overreaction Monday",
+  "how": "Monday (Dec 7) Rich and Chris Brockman ran their weekly 'Overreaction Monday' segment, debating NFL Week 13 hot takes like the Steelers being better without Aaron Rodgers and the Bills being 'fugazi' Super Bowl contenders.",
+  "ours": "Austin Overreaction Monday: JB, Sandy and Tricia each make one wild call off the weekend (Longhorns, Texans, Cowboys) and the others rule it overreaction or legit. Phones: what's your biggest overreaction from this weekend's games?",
+  "url": "https://podcasts.apple.com/us/podcast/nfl-week-13-steelers-bears-bills-cfp-more/id926642601?i=1000806220851"
  },
  "pick_history": [
   {
@@ -3410,6 +3509,12 @@
    "show": "The Jubal Show",
    "format": "CHR/pop",
    "market": "Seattle (Move 106.1 KQMV)"
+  },
+  {
+   "date": "2026-12-08",
+   "show": "The Rich Eisen Show",
+   "format": "Sports talk",
+   "market": "National syndication (Los Angeles)"
   }
  ]
 }
