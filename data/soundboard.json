@@ -4827,6 +4827,23 @@
    "tail_ok": true,
    "status": "ok",
    "order": 19
+  },
+  {
+   "id": "doc-9e3d3d91cf",
+   "url": "https://www.facebook.com/share/v/1EL73QPY1W/",
+   "tag": "",
+   "doc_desc": "Does anyone remember Harpoon Henry’s from the late 80’s in ATX?",
+   "title": "Does anyone remember Harpoon Henry’s from the late 80’s in ATX?",
+   "desc": "Does anyone remember Harpoon Henry’s from the late 80’s in ATX?",
+   "added": "2026-12-08",
+   "file": "sb-audio/doc-9e3d3d91cf.mp3",
+   "duration": 29.8,
+   "outcue": "…corner of I -35 and 290.",
+   "incue": "Finding a great seafood dinner…",
+   "transcript": "Finding a great seafood dinner used to be a lot of hard work. Then folks discovered Harpoon Henry's, an exclusive seafood restaurant, drinking house and oyster bar. At Harpoon Henry's, you can relax and enjoy ocean fresh seafood, honest drinks, and lively atmosphere. Try Harpoon Henry's for lunch, dinner, or late night dining. Open seven days a week with seafood specials and happy hour daily. Harpoon Henry's, on the southeast corner of I -35 and 290.",
+   "status": "ok",
+   "head_ok": false,
+   "tail_ok": true
   }
  ],
  "skipped": [
