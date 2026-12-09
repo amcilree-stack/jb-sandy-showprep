@@ -5528,6 +5528,31 @@
    "tail_ok": false,
    "status": "ok",
    "order": 1
+  },
+  {
+   "id": "johnny-314c433cc1",
+   "source_name": "Johnny",
+   "url": "",
+   "tag": "day-wed",
+   "air_day": "wed",
+   "air_date": "2026-12-09",
+   "received_at": "2026-12-09T08:41:00-06:00",
+   "filed": "2026-12-09",
+   "title": "Boston Grinchiest City",
+   "raw_title": "jbs_replay_i don't like boston  12 9 2026.mp3",
+   "desc": "Replay: the Grinchiest cities list (Boston, Cleveland, Miami, New York, Salt Lake City) and JB on why he doesn't like Boston.",
+   "added": "2026-12-09",
+   "file": "sb-audio/johnny-314c433cc1.mp3",
+   "filename": "jbs_replay_i don't like boston  12 9 2026.mp3",
+   "new_name": "Boston - Grinchiest City.mp3",
+   "md5": "314c433cc1cb7914ee1382b7410df189",
+   "duration": 48.2,
+   "outcue": "…98 -1. Mm. Mm.",
+   "transcript": "All right, I'll swing by for a minute, allow them to envy me, grab a handful of popcorn shrimp and blow out of there. Do you want to know what the Grinchiest cities are? Sure. Boston, Cleveland, Miami, New York, and Salt Lake City. That makes sense to me for some reason, especially Boston. New York is kind of synonymous with Christmas. I would think so too. Rockefeller Plaza. Maybe it's just rock people? Getting killed in the subway, that's festive, right? JB said the funniest thing about Boston. I don't like Boston. And I go, why don't you like Boston? He goes, well, I've never been there, but I just picture a bunch of girls with violins and scraped knees. JB and Sandy. JB and Sandy. Oh, the holidays. Turn up. 98 -1. Mm. Mm.",
+   "head_ok": false,
+   "tail_ok": true,
+   "status": "ok",
+   "order": 1
   }
  ],
  "skipped": [
