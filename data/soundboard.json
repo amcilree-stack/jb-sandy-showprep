@@ -6511,6 +6511,23 @@
    "tail_ok": true,
    "status": "ok",
    "order": 20
+  },
+  {
+   "id": "doc-888093a9a7",
+   "url": "https://www.instagram.com/reel/DgtWWlPJXAd/?hvrq=NTc4MTIwNjQ2YQ%3D%3D",
+   "tag": "",
+   "doc_desc": "What does it say about your IQ if you walk faster or slower",
+   "title": "What does it say about your IQ if you walk faster or slower",
+   "desc": "What does it say about your IQ if you walk faster or slower",
+   "added": "2026-12-11",
+   "file": "sb-audio/doc-888093a9a7.mp3",
+   "duration": 63.5,
+   "outcue": "…explanations like this? Follow for more.",
+   "incue": "Why do some people walk…",
+   "transcript": "Why do some people walk so much faster than everyone else and get annoyed behind slow walkers? You might think it's just impatience, but researchers found a surprising link between how fast you walk and how your brain works. A study in New Zealand followed about 1 ,000 people from birth. At 45, 904 of them had their walking speed measured. The slower walkers scored lower on IQ tests and on processing speed, memory, and reasoning. Brain scans showed their brains looked older, smaller, with a thinner outer layer. And here's the twist. The gap could already be seen at age three. So walking fast doesn't make you smart. It's a window into how well your brain and body are aging. Now think about a busy sidewalk. Your brain is tracking every person, measuring distances and guessing where people will move next. Some people spot the gap before it even opens. So if slow walkers drive you crazy, maybe your legs are just keeping up with your mind. Want more explanations like this? Follow for more.",
+   "status": "ok",
+   "head_ok": false,
+   "tail_ok": true
   }
  ],
  "skipped": [
@@ -6548,6 +6565,11 @@
    "url": "https://www.instagram.com/reel/DgZ6k5ICBOn/?bqrl=NTc4MTIwNjQ2YQ%3D%3D",
    "checked": "2026-12-10",
    "reason": "could not confirm audio"
+  },
+  {
+   "url": "https://www.instagram.com/p/DglP58pwva_/?bqrl=YnZsZWNqMmtyZXV3",
+   "checked": "2026-12-11",
+   "reason": "no audio track (photo post / no video)"
   }
  ]
 }
