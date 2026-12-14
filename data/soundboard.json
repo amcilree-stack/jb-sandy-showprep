@@ -6059,6 +6059,31 @@
    "tail_ok": true,
    "status": "ok",
    "order": 2
+  },
+  {
+   "id": "johnny-745b2111aa",
+   "source_name": "Johnny",
+   "url": "",
+   "tag": "day-mon",
+   "air_day": "mon",
+   "air_date": "2026-12-14",
+   "received_at": "2026-12-14T06:36:00-06:00",
+   "filed": "2026-12-14",
+   "title": "Fall Guy Theme",
+   "raw_title": "theme_the fall guy_FULL Lee Majors.mp3",
+   "desc": "Lee Majors sings \"The Unknown Stuntman,\" the full Fall Guy TV theme. Ends \"...made a lover out of Burt.\"",
+   "added": "2026-12-14",
+   "file": "sb-audio/johnny-745b2111aa.mp3",
+   "filename": "theme_the fall guy_FULL Lee Majors.mp3",
+   "new_name": "Lee Majors - Fall Guy Theme.mp3",
+   "md5": "745b2111aa13e63f9877284a7323903b",
+   "duration": 157.1,
+   "outcue": "…lover out of Bert.",
+   "transcript": "Well, I'm not the kind to kiss and tell, But I've been seen with fire up, I've never been with anything less than a nine, So fine, I've been on fire with Sally Field, Gone fast with a girl named Boa, But somehow they just don't end up as mine, It's a deathly fine life I lead, I take my chances, I die for living in the movies and TV, But the hardest thing I ever do is watch my leading ladies, Kiss some other guy while I'm bandaging my knee, I might fall from a tall building, I might roll a brand new car, Cause I'm the unknown stuntman that made Redfoot set to star. I've never spent much time in school, but I told ladies plenty, It's true, I hire my body out for pay, Hey, hey, I've gotten burned over Cheryl T. Explode up for Rocko Welch, But when I wind up in the hay, it's only hay, Hey, hey, I might jump an open drawbridge or Tarzan from a vine, Cause I'm the unknown stuntman that makes Eastwood look so fine. They'll never make me president, but I got the best girls' ladies, Some days I've got them as far as the eye can see through me, A morning dive with Jackie Smith, I crash in the night with Cheryl, But in the end they never stay with me, I might fall from a tall building, so Bert Reynolds don't get hurt, I might leave a mighty canyon so he can't kiss and flirt, While that smooth talk was kissing my girl, I'm just kissing dirt, Yes, I'm the lone stuntman that made a lover out of Bert.",
+   "head_ok": true,
+   "tail_ok": true,
+   "status": "ok",
+   "order": 3
   }
  ],
  "skipped": [
