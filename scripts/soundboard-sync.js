@@ -53,7 +53,7 @@ let moved = 0, made = 0, failed = 0;
 for (const c of data.clips) {
   const l = links.find((x) => x.url === c.url);
   if (!l) continue;
-  if (l.tag !== c.tag) { c.tag = l.tag; moved++; }
+  if (l.tag !== c.tag && !(/^day-/.test(c.tag || "") && !l.tag)) { c.tag = l.tag; moved++; } // a day-mon.. pad set by hand stays when the doc line has no tag
   if (l.desc && l.desc !== c.doc_desc) { if (c.doc_desc !== undefined) c.desc = l.desc; c.doc_desc = l.desc; } // only a doc edit overrides the written description
 }
 data.skipped = data.skipped || []; // cached: links checked once and found to have no audio (photo posts etc.) -> never re-checked

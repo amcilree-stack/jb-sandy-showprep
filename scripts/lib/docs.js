@@ -101,7 +101,7 @@ function isSocialVideo(url) {
     const u = new URL(url);
     if (!SOCIAL_RE.test(u.hostname)) return false;
     const p = u.pathname;
-    if (/instagram\.com$/.test(u.hostname)) return /^\/(p|reel|reels|tv)\//.test(p);
+    if (/instagram\.com$/.test(u.hostname)) return /^\/(p|reel|reels|tv|share)\//.test(p); // /share/<code> = the link Instagram's Share > Copy link gives (redirects to the reel)
     if (/facebook\.com$/.test(u.hostname)) return /\/(share\/(r|v)|reel|videos|watch)\b/.test(p + u.search);
     if (/(x|twitter)\.com$/.test(u.hostname)) return /\/status\//.test(p);
     return true;
