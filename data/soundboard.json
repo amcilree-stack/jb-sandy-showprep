@@ -5935,6 +5935,31 @@
    "tail_ok": true,
    "status": "ok",
    "order": 16
+  },
+  {
+   "id": "johnny-873609d782",
+   "source_name": "Johnny",
+   "url": "",
+   "tag": "day-mon",
+   "air_day": "mon",
+   "air_date": "2026-12-14",
+   "received_at": "2026-12-14T06:36:00-06:00",
+   "filed": "2026-12-14",
+   "title": "Tricia Certified Santa Helper",
+   "raw_title": "jbs_replay_trisha certified santa helper  jingle out.mp3",
+   "desc": "Tricia was certified as one of Santa's helpers at age 12, and JB notices her pointy ears.",
+   "added": "2026-12-14",
+   "file": "sb-audio/johnny-873609d782.mp3",
+   "filename": "jbs_replay_trisha certified santa helper  jingle out.mp3",
+   "new_name": "Tricia - Certified Santa Helper.mp3",
+   "md5": "873609d782b9ab2e1d82f2dd99e88398",
+   "duration": 50.9,
+   "outcue": "…bit pointy, I noticed.",
+   "transcript": "I'd be fine if Santa didn't bring a stocking for me. I find the stocking to be a bit of an annoyance. Okay. And maybe he just won't get a stocking this year. You can write to him and tell him no stocking. Yeah. I'm sure he can delete that. I don't know if you guys know this, Patricia was certified when she was 12 years old. She got certified as one of Santa's helpers. All right. Yeah. Yeah. I mean, I have paperwork and everything, JB. Yeah. It's very communist in that they identified her very young and this was going to be her future as one of Santa's helpers. Your ears are a bit pointy, I noticed.",
+   "head_ok": true,
+   "tail_ok": true,
+   "status": "ok",
+   "order": 1
   }
  ],
  "skipped": [
