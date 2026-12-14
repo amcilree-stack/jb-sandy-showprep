@@ -6034,6 +6034,31 @@
    "status": "ok",
    "head_ok": false,
    "tail_ok": true
+  },
+  {
+   "id": "johnny-6d83d2ab9e",
+   "source_name": "Johnny",
+   "url": "",
+   "tag": "day-mon",
+   "air_day": "mon",
+   "air_date": "2026-12-14",
+   "received_at": "2026-12-14T06:36:00-06:00",
+   "filed": "2026-12-14",
+   "title": "Squeaky Ear Jug Band",
+   "raw_title": "jbs_funny_albert wants jb and his squeaky ear to join the jug band.mp3",
+   "desc": "Albert from the South Austin Jug Band calls wanting JB and his perfect-pitch squeaky ear to join the band.",
+   "added": "2026-12-14",
+   "file": "sb-audio/johnny-6d83d2ab9e.mp3",
+   "filename": "jbs_funny_albert wants jb and his squeaky ear to join the jug band.mp3",
+   "new_name": "Albert - JB Squeaky Ear for Jug Band.mp3",
+   "md5": "6d83d2ab9ec036e73459f4c698e12e5a",
+   "duration": 40.2,
+   "outcue": "…get back to me.",
+   "transcript": "Hi, this is Albert, and I'm calling from the South Austin Jug Band. And just a few moments ago, I heard JB playing his squeaky ear, and asking how much we sure could use a squeaky ear in the band. I don't know what his availability looks like, but we're pretty much gigged up through January. Well, that's what y 'all learned, this perfect pitch squeaky ear I ever heard in my life. I'm going to leave my number here in my www address so y 'all can get back to me.",
+   "head_ok": true,
+   "tail_ok": true,
+   "status": "ok",
+   "order": 2
   }
  ],
  "skipped": [
