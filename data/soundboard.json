@@ -6101,6 +6101,23 @@
    "status": "ok",
    "head_ok": false,
    "tail_ok": true
+  },
+  {
+   "id": "doc-26ae0e94a7",
+   "url": "https://www.facebook.com/share/v/1EujC9jwb6/",
+   "tag": "",
+   "doc_desc": "When they first opened 1431 40 years ago",
+   "title": "When they first opened 1431 40 years ago",
+   "desc": "When they first opened 1431 40 years ago",
+   "added": "2026-12-16",
+   "file": "sb-audio/doc-26ae0e94a7.mp3",
+   "duration": 80.8,
+   "outcue": null,
+   "incue": null,
+   "transcript": "",
+   "status": "ok",
+   "head_ok": true,
+   "tail_ok": true
   }
  ],
  "skipped": [
