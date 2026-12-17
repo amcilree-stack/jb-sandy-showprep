@@ -2,6 +2,26 @@
  "doc": "https://docs.google.com/document/d/1DT2dLgDE7Hg_TdkzAmNEQKpL1m89vXj6-RyxtHeQQvw/export?format=txt",
  "items": [
   {
+   "id": "sayings-part-2",
+   "title": "Sayings part 2",
+   "body": null,
+   "doc_text": "Sayings part 2",
+   "added": "2026-12-17",
+   "links": [
+    {
+     "url": "https://www.instagram.com/share/FI6kEBXBU",
+     "label": "Sayings part 2"
+    }
+   ],
+   "social": [
+    "https://www.instagram.com/share/FI6kEBXBU"
+   ],
+   "doc_lines": [
+    "f01aea7d5545"
+   ],
+   "partial": "Added to an existing note in the doc"
+  },
+  {
    "id": "where-sayings-come-from",
    "title": "Where Sayings come from",
    "body": null,
