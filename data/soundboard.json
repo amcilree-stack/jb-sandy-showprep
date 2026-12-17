@@ -6118,6 +6118,23 @@
    "status": "ok",
    "head_ok": true,
    "tail_ok": true
+  },
+  {
+   "id": "doc-5821fdf15d",
+   "url": "https://www.instagram.com/share/Ezr_Bek38",
+   "tag": "",
+   "doc_desc": "Where Sayings come from",
+   "title": "Where Sayings come from",
+   "desc": "Where Sayings come from",
+   "added": "2026-12-17",
+   "file": "sb-audio/doc-5821fdf15d.mp3",
+   "duration": 54.1,
+   "outcue": "…mad as a hatter, was born.",
+   "incue": "Old phrases we still use…",
+   "transcript": "Old phrases we still use today and where they actually came from. Back in Victorian England, poverty was extreme. Some families were so desperate for money that they would collect urine and sell it to leather tanners because it was used in processing leather. Families who relied on this were called piss poor, but it got even worse. Some people were so poor they didn't even have a container to collect it in, which is where the phrase, don't have a pot to piss in, comes from. In medieval England, pubs were chaotic and fights broke out often. When things started getting out of control, the bartender would shout, mind your pints in courts, telling people to watch their drinks and avoid spilling them. Over time, this phrase was shortened to mind your P's and Q's, which today means to behave properly or watch your manners. Mind your pan hundreds. Hat makers used mercury to shape felt hats. Long -term exposure to this toxic chemical caused serious mental effects like confusion, mood swings, and strange behavior. People began noticing that many hat makers acted unusually, and that's how the phrase, mad as a hatter, was born.",
+   "status": "ok",
+   "head_ok": false,
+   "tail_ok": true
   }
  ],
  "skipped": [
