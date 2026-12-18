@@ -6827,6 +6827,29 @@
    "tail_ok": true,
    "status": "ok",
    "order": 14
+  },
+  {
+   "id": "johnny-bdd25bb3ab",
+   "source_name": "Johnny",
+   "url": "",
+   "tag": "day-mon",
+   "air_day": "mon",
+   "air_date": "2026-12-21",
+   "received_at": "2026-12-18T20:01:35Z",
+   "filed": "2026-12-18",
+   "title": "Coming Home To Austin",
+   "raw_title": "Coming home to austin – the austin sound",
+   "desc": "The Austin Sound — Coming Home to Austin (full song).",
+   "added": "2026-12-18",
+   "file": "sb-audio/johnny-bdd25bb3ab.mp3",
+   "filename": "jbs_coming home to austin_the austin sound.mp3",
+   "md5": "bdd25bb3ab1a744e51d893438cd12ec8",
+   "duration": 243.2,
+   "outcue": "…I'm coming home to Austin",
+   "transcript": "We're listening to the dashboard, I'm on the road again Mountains, valleys and deserts don't know how long it's been And I miss my friends Beat the heat for the season, look at the cream of bread I've been riding it high, I'm trying to make it last Running out of gas, it's been going fast I got a store that boots on the ground Take you out and tell you about the place I found It's not about the money, not about the fame Those ain't the reasons people know my name There's a big ol' world out there to get lost in But I'm coming home now I stand Let's go digital congress, there's always something new Should've seen how it used to be before the skyline grew I've been changing too, I think so have you I got a store that boots on the ground Take you out and tell you about the place I found It's not about the money, not about the fame Those ain't the reasons people know my name There's a big ol' world out there to get lost in But I'm coming home now I stand All this time I never knew what I was missing Now I know the heart, don't be looking if you listen If you think a man just got your own It isn't true, it isn't true You gotta slow down, boots on the ground Take you out and tell you about the place I found It's not about the money, not about the fame Those ain't the reasons people know my name There's a big ol' world out there to get lost in You gotta slow down, boots on the ground Take you out and tell you about the place I found It's not about the money, not about the fame Those ain't the reasons people know my name There's a big ol' world out there to get lost in It's a big ol' world out there to get lost in I'm coming home now I stand I'm coming home now I stand",
+   "head_ok": true,
+   "tail_ok": false,
+   "status": "ok"
   }
  ],
  "skipped": [
