@@ -6802,6 +6802,31 @@
    "tail_ok": true,
    "status": "ok",
    "order": 13
+  },
+  {
+   "id": "johnny-417b5a5c81",
+   "source_name": "Johnny",
+   "url": "",
+   "tag": "day-fri",
+   "air_day": "fri",
+   "air_date": "2026-12-18",
+   "received_at": "2026-12-18T08:27:59-06:00",
+   "filed": "2026-12-18",
+   "title": "George Strait Duet",
+   "raw_title": "jbs_funny_george strait duet on hee haw.mp3",
+   "desc": "Hee Haw duet with George Strait: she sings \"Got me this sweet thing, his name is George Strait,\" then \"Where are you tonight? Why did you leave me here all alone?\"",
+   "added": "2026-12-18",
+   "file": "sb-audio/johnny-417b5a5c81.mp3",
+   "filename": "jbs_funny_george strait duet on hee haw.mp3",
+   "new_name": "Hee Haw - George Strait Duet.mp3",
+   "md5": "417b5a5c81f84905aeec17387ff16e6d",
+   "duration": 35,
+   "outcue": "…And you were gone",
+   "transcript": "My old man said that I should obey him And he said I had to get one thing straight Hot dog, this time I did I followed his orders Got me this sweet thing His name is George Strait Well, where are you tonight? Why did you leave me here all alone? I searched the world over And I thought I felt too low You made it over And you were gone",
+   "head_ok": false,
+   "tail_ok": true,
+   "status": "ok",
+   "order": 14
   }
  ],
  "skipped": [
