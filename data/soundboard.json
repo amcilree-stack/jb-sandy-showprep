@@ -6068,6 +6068,23 @@
    "tail_ok": true,
    "status": "ok",
    "order": 26
+  },
+  {
+   "id": "doc-e479a5e5f3",
+   "url": "https://www.instagram.com/reel/DgM1-ExSZwv/?avpt=YjFrdHB5dG9uMHZ0",
+   "tag": "",
+   "doc_desc": "We should save this version of this girl singing, happy birthday",
+   "title": "We should save this version of this girl singing, happy birthday",
+   "desc": "We should save this version of this girl singing, happy birthday",
+   "added": "2026-12-21",
+   "file": "sb-audio/doc-e479a5e5f3.mp3",
+   "duration": 17.8,
+   "outcue": "Happy birthday to you",
+   "incue": "Happy birthday to you",
+   "transcript": "Happy birthday to you",
+   "status": "ok",
+   "head_ok": false,
+   "tail_ok": true
   }
  ],
  "skipped": [
