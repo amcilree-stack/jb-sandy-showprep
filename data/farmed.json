@@ -2,6 +2,96 @@
  "note": "Bits farmed from other morning shows, rewritten as JB & Sandy Austin versions. Items older than 7 days drop to the archive. Newest first.",
  "items": [
   {
+   "id": "mojo-shes-changing-him",
+   "added": "2026-12-22",
+   "show": "Mojo in the Morning",
+   "title": "When a New Partner Completely Changes Your Friend",
+   "how": "Monday (Dec 21) the show talked about watching a close friend totally transform once they start dating someone new — new style, new hobbies, disappearing from the group.",
+   "ours": "Who Is This Guy?: JB, Sandy and Tricia talk about the friends who turned into completely different people the second they got a new significant other. Phones: Austin, what's the biggest personality flip you've seen a friend pull for a new relationship?",
+   "url": "https://omny.fm/shows/mojo-in-the-morning/shes-changing-him-1"
+  },
+  {
+   "id": "mojo-walmart-layaway-hiding-items",
+   "added": "2026-12-22",
+   "show": "Mojo in the Morning",
+   "title": "DIY Store Layaway: Hiding Things on the Shelf for Later",
+   "how": "Monday (Dec 21) listeners confessed their sneaky ways of stashing items behind other merchandise at the store until payday or until they're ready to buy.",
+   "ours": "H-E-B & Target Stash Spots: JB, Sandy and Tricia admit whether they've ever hidden the last item in their size behind the towels to come back for it later. Phones: Austin, have you ever done 'DIY layaway' in a store — and was it still there when you went back?",
+   "url": "https://omny.fm/shows/mojo-in-the-morning/walmart-layaway-3"
+  },
+  {
+   "id": "mojo-shannon-broke-st-joseph-statue",
+   "added": "2026-12-22",
+   "show": "Mojo in the Morning",
+   "title": "Good Luck Superstitions: Does a Broken St. Joseph Statue Still Work?",
+   "how": "Monday (Dec 21) Shannon admitted she broke the head off a St. Joseph statue meant to help sell a house, sparking a debate over lucky charms and superstitions.",
+   "ours": "Superstition Check: JB, Sandy and Tricia compare the weird lucky rituals they actually follow — from burying St. Joseph in the yard to game-day jerseys. Phones: Austin, what's the strangest superstition or good-luck ritual you swear actually worked?",
+   "url": "https://omny.fm/shows/mojo-in-the-morning/shannon-broke-the-head-off-a-saint-1"
+  },
+  {
+   "id": "joe-jeds-overnight-leftovers",
+   "added": "2026-12-22",
+   "show": "The Joe Show",
+   "title": "How Long Can Leftovers Sit Out Before You Won't Touch Them?",
+   "how": "Monday (Dec 21) Jed caught heat after eating Christmas party leftovers that had been sitting out on the counter overnight.",
+   "ours": "The Countertop Clock: JB, Sandy and Tricia draw the line on overnight pizza, brisket and holiday leftovers — toss it after two hours or microwave it and pray? Phones: Austin, what's the longest you've let food sit out and still eaten it?",
+   "url": "https://omny.fm/shows/the-joe-show/jeds-leftovers-2"
+  },
+  {
+   "id": "joe-letting-them-win",
+   "added": "2026-12-22",
+   "show": "The Joe Show",
+   "title": "Do You Let Your Kid (or Partner) Win, or Crush Them?",
+   "how": "Monday (Dec 21) the crew debated whether you let your kids or significant other win at board games and Mario Kart, or play full-speed to teach them a lesson.",
+   "ours": "No Mercy at Monopoly: JB, Sandy and Tricia fess up on whether they ease up during family game night or go undefeated against an eight-year-old. Phones: Austin, do you let your kid or spouse win — or do they have to earn it?",
+   "url": "https://omny.fm/shows/the-joe-show/letting-them-win"
+  },
+  {
+   "id": "joe-how-long-is-too-long-hug",
+   "added": "2026-12-22",
+   "show": "The Joe Show",
+   "title": "Hug It Out: How Many Seconds Before a Hug Gets Awkward?",
+   "how": "Monday (Dec 21) Ashley got called out for giving the longest hugs on the show, opening a debate on when a warm hug crosses into uncomfortable territory.",
+   "ours": "The Holiday Hug Timer: With family gatherings all week, JB, Sandy and Tricia debate the ideal hug length and the dreaded double-pat exit signal. Phones: Austin, are you a quick side-hugger or a five-second squeezer?",
+   "url": "https://omny.fm/shows/the-joe-show/hug-it-out"
+  },
+  {
+   "id": "joe-childhood-movies-life-lessons",
+   "added": "2026-12-22",
+   "show": "The Joe Show",
+   "title": "Childhood Movies That Actually Taught You a Real Life Lesson",
+   "how": "Monday (Dec 21) the show asked which movies they watched as kids ended up sticking with them and teaching a real-world lesson they still use as adults.",
+   "ours": "Movie Wisdom: JB, Sandy and Tricia pick the kid or family movie that unexpectedly stuck with them into adulthood. Phones: Austin, what childhood movie actually taught you a life lesson you still remember?",
+   "url": "https://omny.fm/shows/the-joe-show/movies-that-taught-life-lessons"
+  },
+  {
+   "id": "seacrest-jealous-boyfriends-hinge-openers",
+   "added": "2026-12-22",
+   "show": "On Air with Ryan Seacrest",
+   "title": "Best (and Worst) Dating App Opening Lines",
+   "how": "Monday (Dec 21) Ryan's crew broke down Macayla's Hinge opening lines alongside stories of jealous partners and dating-app red flags.",
+   "ours": "First-Message Hall of Fame: JB, Sandy and Tricia rate the opening lines people actually send on Hinge and Bumble — what gets a reply and what gets an instant unmatch. Phones: Austin, what's the best or worst opening line you've ever gotten on a dating app?",
+   "url": "https://omny.fm/shows/on-air-with-ryan-seacrest/jealous-boyfriends-opening-lines-on-hinge"
+  },
+  {
+   "id": "elvis-live-christmas-tree-critters",
+   "added": "2026-12-22",
+   "show": "Elvis Duran and the Morning Show",
+   "title": "Live Christmas Tree Surprises: What Crawled Out of Yours?",
+   "how": "Monday (Dec 21) Elvis and the crew swapped stories about hidden critters — bugs, spiders and praying mantises — hatching out of real Christmas trees once they warm up indoors.",
+   "ours": "Real Tree Regrets: JB, Sandy and Tricia debate real pine versus artificial — and the nightmare of discovering a stowaway in the branches on December 23. Phones: Austin, have you ever had a bug, bird or critter pop out of a real Christmas tree?",
+   "url": "https://omny.fm/shows/elvis-duran-and-the-morning-show-on-demand/full-show-the-day-we-got-butthurt"
+  },
+  {
+   "id": "elvis-worst-gifts-from-your-boss",
+   "added": "2026-12-22",
+   "show": "Elvis Duran and the Morning Show",
+   "title": "The Worst Holiday Gift You Ever Got From Your Boss",
+   "how": "Sunday (Dec 20) the Daily Highlight revisited their favorite worst-boss-gift confessions — from a gift card to a closed spa to the classic holiday ham debate.",
+   "ours": "Jelly of the Month Club: Right before office holiday parties wrap up, JB, Sandy and Tricia share the most laughable company gifts they've ever been handed. Phones: Austin, what's the worst Christmas gift or bonus a boss has ever given you?",
+   "url": "https://omny.fm/shows/elvis-durans-daily-highlight/best-moments-of-2026-worst-gifts-from-your-boss"
+  },
+  {
    "id": "mojo-holiday-tipping-guide",
    "added": "2026-12-21",
    "show": "Mojo in the Morning",
@@ -4125,13 +4215,13 @@
   }
  ],
  "pick": {
-  "date": "2026-12-21",
-  "show": "The Dave Berry Breakfast Show",
-  "market": "London, UK (Absolute Radio)",
-  "title": "Strange Christmas Cards & Year-End Confessions",
-  "how": "Friday (Dec 18) Dave Berry opened the phones for 'Is It Weird That...', swapped stories about the strangest Christmas cards listeners have received, and invited year-end confessions before 2026 wraps up.",
-  "ours": "Year-End Confessions & Weird Cards: JB, Sandy and Tricia read the strangest holiday cards they've ever gotten and clear their conscience before January 1. Phones: Austin, what's the weirdest Christmas card you've ever received — or what's one confession you need off your chest before 2026 ends?",
-  "url": "https://podcasts.apple.com/us/podcast/someone-think-of-the-macaulays/id1288596831?i=1000808206592"
+  "date": "2026-12-22",
+  "show": "Billy & Lisa in the Morning",
+  "market": "Boston (KISS 108 WXKS)",
+  "title": "TV Cheating: Watching Ahead Without Your Partner",
+  "how": "Monday (Dec 21) Billy and Lisa debated the rules of watching TV shows with a partner on a different schedule — whether watching episodes ahead counts as a betrayal or just survival.",
+  "ours": "Streaming Cheating Court: JB, Sandy and Tricia admit whether they've ever watched the next episode without their spouse and pretended it was their first time seeing it. Phones: Austin, have you ever been caught watching a show ahead of your partner — or do you have strict rules about it?",
+  "url": "https://omny.fm/shows/billy-lisa-in-the-morning/2026-most-searched-watching-shows-together"
  },
  "pick_history": [
   {
@@ -4397,6 +4487,12 @@
    "show": "The Dave Berry Breakfast Show",
    "format": "International (UK) rock/alternative",
    "market": "London, UK (Absolute Radio)"
+  },
+  {
+   "date": "2026-12-22",
+   "show": "Billy & Lisa in the Morning",
+   "format": "CHR/pop",
+   "market": "Boston (KISS 108 WXKS)"
   }
  ]
 }
