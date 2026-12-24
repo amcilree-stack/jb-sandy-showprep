@@ -2,6 +2,96 @@
   "note": "Bits farmed from other morning shows, rewritten as JB & Sandy Austin versions. Items older than 7 days drop to the archive. Newest first.",
   "items": [
     {
+      "id": "mojo-elfstrophe-disasters",
+      "added": "2026-12-24",
+      "show": "Mojo in the Morning",
+      "title": "Elfstrophe: Elf on the Shelf Disasters",
+      "how": "Wednesday (Dec 23) Mojo and the crew swapped listener Elf on the Shelf horror stories — from dogs chewing up the elf to accidentally burning its legs.",
+      "ours": "Austin Elf Disasters: JB, Sandy and Tricia trade their worst Elf on the Shelf fails — forgetting to move it until 6 a.m., pets destroying it, or kids catching them red-handed. Phones: Austin, what's the biggest Elf on the Shelf disaster you've had to cover up?",
+      "url": "https://omny.fm/shows/mojo-in-the-morning/elfstrophe-1"
+    },
+    {
+      "id": "mojo-holiday-tech-support-grandma",
+      "added": "2026-12-24",
+      "show": "Mojo in the Morning",
+      "title": "Holiday Family IT: Troubleshooting Tech for Your Relatives",
+      "how": "Wednesday (Dec 23) Kev recounted playing emergency tech support for his sports-loving grandma when her DirecTV broke down right before her favorite game.",
+      "ours": "The Unpaid Family IT Guy: JB, Sandy and Tricia talk about getting roped into fixing Wi-Fi, TVs and iPhones the second you walk in for Christmas. Phones: Austin, what's the wildest tech-support emergency a parent or grandparent has called you in to fix?",
+      "url": "https://omny.fm/shows/mojo-in-the-morning/kev-had-to-troubleshoot-for-his-grandma-1"
+    },
+    {
+      "id": "mojo-sentimental-decorations-throw-out",
+      "added": "2026-12-24",
+      "show": "Mojo in the Morning",
+      "title": "Sentimental Holiday Decor: Keep It Forever or Toss It?",
+      "how": "Wednesday (Dec 23) Shannon sparked a debate over nostalgia versus clutter when she admitted she wanted a sentimental Christmas decoration thrown out.",
+      "ours": "Christmas Clutter Check: JB, Sandy and Tricia fess up to the battered ornaments and ancient holiday decor they'd secretly love to retire if their family wouldn't revolt. Phones: Austin, what's the one raggedy holiday decoration in your house that someone refuses to let go of?",
+      "url": "https://omny.fm/shows/mojo-in-the-morning/shannon-wants-it-thrown-out-2"
+    },
+    {
+      "id": "mojo-apple-watch-saved-his-life",
+      "added": "2026-12-24",
+      "show": "Mojo in the Morning",
+      "title": "Smartwatch Saves: When a Wearable Caught a Real Emergency",
+      "how": "Wednesday (Dec 23) callers shared stories of Apple Watches and wearables alerting them to AFib and other serious heart issues before they realized anything was wrong.",
+      "ours": "Tech That Actually Saved the Day: JB, Sandy and Tricia talk about how many people ignore those wrist notifications — until one actually catches something huge. Phones: Austin, has a smartwatch, phone alert or random gadget ever caught a health scare or emergency for you or someone you love?",
+      "url": "https://omny.fm/shows/mojo-in-the-morning/apple-watch-saved-his-life-1"
+    },
+    {
+      "id": "mojo-putting-off-dental-fix",
+      "added": "2026-12-24",
+      "show": "Mojo in the Morning",
+      "title": "Procrastination Hall of Fame: Living Without a Tooth for Three Years",
+      "how": "Wednesday (Dec 23) Anna shared how she went three full years without a tooth before finally getting it fixed after a string of delays.",
+      "ours": "The Fix You Kept Putting Off: JB, Sandy and Tricia confess the nagging health, car or house repairs they ignored way longer than any reasonable adult should. Phones: Austin, what's the ridiculous thing you put off fixing for months — or years — before finally dealing with it?",
+      "url": "https://omny.fm/shows/mojo-in-the-morning/anna-finally-got-her-tooth-2"
+    },
+    {
+      "id": "mojo-filthy-car-confessions",
+      "added": "2026-12-24",
+      "show": "Mojo in the Morning",
+      "title": "Filthy Car Confessions: How Embarrassing Is Your Ride Right Now?",
+      "how": "Wednesday (Dec 23) Mojo roasted Luke's filthy Jeep and talked about climbing back into a neglected, dust-collecting car.",
+      "ours": "Passenger-Seat Shove: JB, Sandy and Tricia rate who on the show has the messiest car and what you'd find under their seats right now. Phones: Austin, what's the most embarrassing thing sitting in your car right now if someone had to hop in for a ride?",
+      "url": "https://omny.fm/shows/mojo-in-the-morning/lukes-jeep-is-filthy-black-ice-1"
+    },
+    {
+      "id": "seacrest-no-boyfriend-at-birthday",
+      "added": "2026-12-24",
+      "show": "On Air with Ryan Seacrest",
+      "title": "Birthday Boundary Check: Is It Wrong to Not Invite Your Partner?",
+      "how": "Wednesday (Dec 23) Ryan and the crew debated whether it's totally fair — or a huge red flag — to tell your boyfriend you don't want him at your birthday party.",
+      "ours": "Partners-Free Birthday?: JB, Sandy and Tricia argue over whether a birthday night out should always include your significant other or if a friends-only pass is completely fine. Phones: Austin, would you be hurt if your partner wanted a birthday party without you — or do you get it?",
+      "url": "https://omny.fm/shows/on-air-with-ryan-seacrest/birthday-party-drama-sofia-s-new-roommate-macayla-s-future-husband"
+    },
+    {
+      "id": "elvis-christopher-columbus-generation",
+      "added": "2026-12-24",
+      "show": "Elvis Duran and the Morning Show",
+      "title": "Acting Like You Invented It: Things Younger Generations 'Just Discovered'",
+      "how": "Wednesday (Dec 23) Elvis and the crew joked about whether Gen Z is the 'Christopher Columbus generation' for acting like they just discovered everyday trends that have been around for decades.",
+      "ours": "We Did That in 1998: JB, Sandy and Tricia laugh about classic Austin hangouts, fashion, music and hacks that younger folks are suddenly treating like brand-new inventions. Phones: Austin, what old-school thing have you seen someone 'discover' recently like it hasn't existed forever?",
+      "url": "https://omny.fm/shows/elvis-duran-and-the-morning-show-on-demand/full-show-the-day-we-named-a-generation"
+    },
+    {
+      "id": "elvis-pasta-in-giant-cheese-wheel",
+      "added": "2026-12-24",
+      "show": "Elvis Duran and the Morning Show",
+      "title": "Tableside Cheese-Wheel Pasta: Genius or Totally Unsanitary?",
+      "how": "Thursday (Dec 24) on the Elvis Duran crew's Brooklyn Boys podcast, Brody called it disgusting and unsanitary that Skeery ate pasta tossed tableside inside a giant hollowed-out wheel of cheese.",
+      "ours": "Fancy Food or Germ Factory?: JB, Sandy and Tricia debate over-the-top restaurant stunts — cheese-wheel pasta, shared fondue pots, tableside guac — and where they draw the hygiene line. Phones: Austin, what popular restaurant dish or tableside gimmick grosses you out?",
+      "url": "https://omny.fm/shows/the-brooklyn-boys-podcast/400-may-the-four-hundreth-be-with-you"
+    },
+    {
+      "id": "elvis-gifts-we-actually-want",
+      "added": "2026-12-24",
+      "show": "Elvis Duran and the Morning Show",
+      "title": "Drop the Polite Answer: What Gift Do You Actually Want?",
+      "how": "Tuesday (Dec 22) on the After Party podcast, the Elvis Duran crew skipped the polite wish list and shared the honest, slightly weird gifts they'd genuinely love to unwrap.",
+      "ours": "The Real Wish List: JB, Sandy and Tricia skip 'oh, I don't need anything' and name the one practical or weirdly specific gift they'd actually be thrilled to open tomorrow morning. Phones: Austin, if nobody judged you, what's the honest gift you're secretly hoping for this Christmas?",
+      "url": "https://omny.fm/shows/elvis-duran-after-party/gifts-we-would-love-to-receive-after-party-podcast"
+    },
+    {
       "id": "mojo-can-you-date-an-exs-sibling",
       "added": "2026-12-23",
       "show": "Mojo in the Morning",
@@ -4305,13 +4395,13 @@
     }
   ],
   "pick": {
-    "date": "2026-12-23",
-    "show": "TSN 1200 Mornings",
-    "market": "Ottawa, Canada (TSN 1200)",
-    "title": "Last-Minute Christmas Shopping Theories & Procrastinator Strategies",
-    "how": "Tuesday (Dec 22) JR and the TSN 1200 crew traded their Christmas shopping theories and last-minute gift-buying tactics two days before Christmas.",
-    "ours": "The Dec. 23 Panic Plan: JB, Sandy and Tricia share their own Christmas shopping theories — whether waiting until the final 48 hours actually makes you more decisive or just leads to gas-station gift cards. Phones: Austin, what's your tried-and-true last-minute Christmas shopping theory or hack?",
-    "url": "https://omny.fm/shows/tsn-mornings/tsn-mornings-december-22-2026-hour-3-cheryl-pounder-and-some-christmas-shopping-theories"
+    "date": "2026-12-24",
+    "show": "The Fred Show",
+    "market": "Chicago (WKSC 103.5 KISS FM)",
+    "title": "What Do You Spend Your 'Adult Money' On?",
+    "how": "Wednesday (Dec 23) Fred asked listeners to confess the hilariously specific, frivolous or inner-child things they happily blow their adult money on now that nobody can tell them no.",
+    "ours": "Adult Money Confessions: JB, Sandy and Tricia fess up to the totally unnecessary things they buy now just because they're grown-ups with their own paycheck — from fancy groceries to nostalgic hobbies. Phones: Austin, what's the most ridiculous thing you proudly spend your 'adult money' on?",
+    "url": "https://omny.fm/shows/the-fred-show-on-demand/full-show-12-23-2026"
   },
   "pick_history": [
     {
@@ -4589,6 +4679,12 @@
       "show": "TSN 1200 Mornings",
       "format": "International (Canada) sports talk",
       "market": "Ottawa, Canada (TSN 1200)"
+    },
+    {
+      "date": "2026-12-24",
+      "show": "The Fred Show",
+      "format": "CHR/pop",
+      "market": "Chicago (WKSC 103.5 KISS FM)"
     }
   ]
 }
